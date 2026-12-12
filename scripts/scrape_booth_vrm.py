@@ -1225,6 +1225,14 @@ def main() -> int:
     print(f"[stats] wrote {stats_path}", flush=True)
 
     write_generated_references(items, stats, refs_dir)
+
+    # Re-index local/bundled .vrm/.fbx/.blend assets so local_assets table stays populated
+    try:
+        import vrm_assets
+
+        vrm_assets.cmd_index_local(db_dir / "vrm_models.sqlite", [], False, False)
+    except Exception as e:
+        print(f"[warn] skipped local asset re-index: {e}", file=sys.stderr)
     return 0
 
 

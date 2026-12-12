@@ -105,6 +105,8 @@ python scripts/query_vrm.py --rig ARKit_PerfectSync --limit 10
    - Duduk / jongkok 90° (cek lipatan pinggul, lutut, dan collider rok).
    - Putar kepala ±45° & tunduk 30° (cek leher dan poni).
 3. **Uji Ekspresi**: Aktifkan `blink` + `aa` + `happy` bersamaan — pastikan bulu mata tidak menembus kelopak dan gigi/lidah tidak tembus pipi.
-4. **Cek Metadata & Lisensi VRM**:
+4. **Uji Irisan Rambut Otomatis (Blender):**
+   - Jalankan `references/mira-sela-studies/Studi/cek_rambut.py` pada mode `--background` untuk mendeteksi irisan BVH rambut-vs-rambut dan rambut-vs-kulit dari 7 sudut ortografis (lihat panduan lengkap & standar profil wajah/poni/pelipis/bobot rambut di [Standar Model Mira.md](mira-sela-studies/Standar%20Model%20Mira.md)).
+5. **Cek Metadata & Lisensi VRM**:
    - Isi `Title`, `Version`, `Author`, `Thumbnail`, dan izin penggunaan (`avatarPermission`, `commercialUsage`, `redistribution`) di VRM Meta.
    - **Penting**: Saat mengunduh model referensi dari Booth.pm, jangan pernah mendistribusikan ulang mesh/tekstur asli kreator jika lisensinya `redistribute_no` atau `VN3` non-redistribusi. Gunakan sebagai referensi studi, proporsi, dan perbandingan teknis, atau pilih model `CC0` / `MIT` bila ingin memodifikasi langsung sebagai basis.

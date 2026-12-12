@@ -192,6 +192,174 @@ def print_table(items: list[dict[str, Any]], show_score: bool = False) -> None:
         print(row_str)
 
 
+def get_local_assets(conn: sqlite3.Connection, booth_item_id: int | None = None) -> list[dict[str, Any]]:
+    has_tbl = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='local_assets'"
+    ).fetchone()
+    if not has_tbl:
+        return []
+    if booth_item_id is not None:
+        rows = conn.execute(
+            "SELECT * FROM local_assets WHERE booth_item_id = ? ORDER BY extension, file_name",
+            (booth_item_id,),
+        ).fetchall()
+    else:
+        rows = conn.execute(
+            "SELECT * FROM local_assets ORDER BY source_group, file_name"
+        ).fetchall()
+    out: list[dict[str, Any]] = []
+    for r in rows:
+        d = dict(r)
+        rel = d.get("rel_path") or ""
+        if rel and (ROOT / rel).exists():
+            d["resolved_path"] = str((ROOT / rel).resolve())
+        else:
+            d["resolved_path"] = d.get("abs_path") or rel
+        out.append(d)
+    return out
+
+
+def cmd_local_assets(
+    conn: sqlite3.Connection,
+    ext: str | None,
+    query: str | None,
+    max_polys: int | None,
+    limit: int,
+    as_json: bool,
+) -> int:
+    assets = get_local_assets(conn)
+    if ext:
+        e = ext.lower() if ext.startswith(".") else "." + ext.lower()
+        assets = [a for a in assets if (a.get("extension") or "").lower() == e]
+    if query:
+        terms = [t.lower() for t in query.split() if t.strip()]
+        filtered = []
+        for a in assets:
+            hay = (
+                (a.get("file_name") or "")
+                + " "
+                + (a.get("rel_path") or "")
+                + " "
+                + (a.get("meta_json") or "")
+            ).lower()
+            if all(t in hay for t in terms):
+                filtered.append(a)
+        assets = filtered
+    if max_polys is not None:
+        assets = [
+            a
+            for a in assets
+            if a.get("triangle_count") is not None and a["triangle_count"] <= max_polys
+        ]
+
+    total = len(assets)
+    shown = assets[:limit] if limit > 0 else assets
+
+    if as_json:
+        out = []
+        for a in shown:
+            meta = json.loads(a.get("meta_json") or "{}")
+            a_copy = dict(a)
+            a_copy["meta"] = meta
+            if meta.get("materials_json"):
+                a_copy["materials_json_resolved"] = str((ROOT / meta["materials_json"]).resolve())
+            if meta.get("textures"):
+                a_copy["texture_paths_resolved"] = [str((ROOT / t).resolve()) for t in meta["textures"]]
+            if meta.get("preview"):
+                a_copy["preview_resolved"] = str((ROOT / meta["preview"]).resolve())
+            out.append(a_copy)
+        print(json.dumps({"total": total, "shown": len(out), "assets": out}, ensure_ascii=False, indent=2))
+        return 0
+    if not shown:
+        print("No matching local .vrm/.fbx/.blend assets found. Run `python scripts/vrm_assets.py index-local`.")
+        return 0
+    print(f"# Directly Accessible Local 3D Assets ({total} total, showing {len(shown)})\n")
+    print("| File | Ext | Size | Tris | Bones | Mats | Tex | Height | Path |")
+    print("| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |")
+    for a in shown:
+        meta = json.loads(a.get("meta_json") or "{}")
+        mb = f"{a['file_size_bytes'] / (1024*1024):.2f} MB"
+        tris = f"{a['triangle_count']:,}" if a.get("triangle_count") else "-"
+        bones = str(a["humanoid_bone_count"]) if a.get("humanoid_bone_count") else "-"
+        mats = str(a["material_count"]) if a.get("material_count") else "-"
+        tex = str(meta.get("texture_count")) if meta.get("texture_count") is not None else "-"
+        ht = f"{a['estimated_height_m']:.2f}m" if a.get("estimated_height_m") else "-"
+        print(
+            f"| `{a['file_name']}` | `{a['extension']}` | {mb} | "
+            f"{tris} | {bones} | {mats} | {tex} | {ht} | `{a['resolved_path']}` |"
+        )
+    return 0
+
+
+def cmd_inspect_asset(conn: sqlite3.Connection, target: str, as_json: bool) -> int:
+    assets = get_local_assets(conn)
+    t_low = target.lower()
+    matches = [
+        a
+        for a in assets
+        if t_low in (a.get("file_name") or "").lower()
+        or t_low in (a.get("rel_path") or "").lower()
+    ]
+    if not matches:
+        print(f"No local asset matching '{target}'.", file=sys.stderr)
+        return 1
+    # Prefer .fbx match if both .fbx and .vrm match
+    matches.sort(key=lambda a: (0 if a["extension"] == ".fbx" else 1, len(a["file_name"])))
+    a = matches[0]
+    meta = json.loads(a.get("meta_json") or "{}")
+    mat_detail: dict[str, Any] = {}
+    if meta.get("materials_json") and (ROOT / meta["materials_json"]).exists():
+        mat_detail = json.loads((ROOT / meta["materials_json"]).read_text(encoding="utf-8"))
+
+    payload = {
+        "file_name": a["file_name"],
+        "extension": a["extension"],
+        "resolved_path": a["resolved_path"],
+        "rel_path": a["rel_path"],
+        "file_size_mb": round(a["file_size_bytes"] / 1048576, 2),
+        "triangle_count": a["triangle_count"],
+        "vertex_count": a["vertex_count"],
+        "humanoid_bone_count": a["humanoid_bone_count"],
+        "material_count": a["material_count"],
+        "expression_count": a["expression_count"],
+        "estimated_height_m": a["estimated_height_m"],
+        "materials_json_path": str((ROOT / meta["materials_json"]).resolve()) if meta.get("materials_json") else None,
+        "texture_paths": [str((ROOT / t).resolve()) for t in (meta.get("textures") or [])],
+        "preview_path": str((ROOT / meta["preview"]).resolve()) if meta.get("preview") else None,
+        "materials_manifest": mat_detail,
+    }
+    if as_json:
+        print(json.dumps(payload, ensure_ascii=False, indent=2))
+        return 0
+
+    print(f"# Local Asset Dossier: `{payload['file_name']}`")
+    print(f"- **File Path:** `{payload['resolved_path']}` ({payload['file_size_mb']} MB)")
+    print(f"- **Collection / Style:** `{meta.get('collection', a['source_group'])}` / `{meta.get('style', '-')}`")
+    print(f"- **License:** {meta.get('license', '-')}")
+    print(
+        f"- **Specs:** Tris=`{payload['triangle_count']}` | Verts=`{payload['vertex_count']}` | "
+        f"Bones=`{payload['humanoid_bone_count']}` | Materials=`{payload['material_count']}` | "
+        f"Expressions=`{payload['expression_count']}` | Height=`{payload['estimated_height_m']}m`"
+    )
+    if payload["materials_json_path"]:
+        print(f"- **Materials Manifest:** `{payload['materials_json_path']}`")
+    if payload["preview_path"]:
+        print(f"- **Preview Image:** `{payload['preview_path']}`")
+    if payload["texture_paths"]:
+        print("\n## Texture Files")
+        for tp in payload["texture_paths"]:
+            print(f"- `{tp}`")
+    if mat_detail.get("materials"):
+        print("\n## Materials")
+        for m in mat_detail["materials"]:
+            print(
+                f"- **{m.get('name')}**: base_color=`{m.get('base_color')}`, "
+                f"metallic=`{m.get('metallic')}`, roughness=`{m.get('roughness')}`, "
+                f"textures={[t.get('filepath') for t in (m.get('textures') or [])]}"
+            )
+    return 0
+
+
 def cmd_inspect(conn: sqlite3.Connection, item_id: int, as_json: bool) -> int:
     row = conn.execute("SELECT * FROM items WHERE id = ?", (item_id,)).fetchone()
     if not row:
@@ -199,6 +367,8 @@ def cmd_inspect(conn: sqlite3.Connection, item_id: int, as_json: bool) -> int:
         return 1
 
     it = row_to_dict(row, include_description=True)
+    local_files = get_local_assets(conn, booth_item_id=item_id)
+    it["local_assets"] = local_files
     if as_json:
         print(json.dumps(it, ensure_ascii=False, indent=2))
         return 0
@@ -220,6 +390,16 @@ def cmd_inspect(conn: sqlite3.Connection, item_id: int, as_json: bool) -> int:
     print(f"- **Tools:** {', '.join(it['creation_tools']) or 'Unspecified'}")
     print(f"- **License Signals:** {', '.join(it['license_flags']) or 'Check Booth page'}")
     print(f"- **Tags:** {', '.join(it['tags'])}")
+
+    if local_files:
+        print("\n## Locally Available 3D Files (Ready to Open Directly)")
+        for lf in local_files:
+            print(f"- `{lf['file_name']}` ({lf['extension']}) -> `{lf['resolved_path']}`")
+    else:
+        print("\n## Direct Access Helpers")
+        print(f"- Download public preview images (no login): `python scripts/vrm_assets.py fetch-previews {item_id}`")
+        print(f"- Download Booth files (requires your `BOOTH_COOKIE` or manual download into `assets/local/booth_{item_id}/`): `python scripts/vrm_assets.py fetch-booth {item_id}`")
+        print("- Or open bundled open-licensed `.vrm`/`.fbx` samples immediately: `python scripts/query_vrm.py --local-assets`")
 
     print("\n## Free Downloadable Variations")
     for fv in it["free_variations"]:
@@ -398,6 +578,33 @@ def cmd_brief(conn: sqlite3.Connection, brief: str, limit: int, as_json: bool) -
         )
     print("")
     print_table(top, show_score=True)
+
+    # Also suggest directly accessible local .vrm/.fbx files matching the brief
+    local_assets = get_local_assets(conn)
+    if local_assets:
+        pref_ext = ".fbx" if ("fbx" in want_formats) else ".vrm"
+        picked = []
+        for a in local_assets:
+            fn = a["file_name"].lower()
+            s = 0
+            if a["extension"] == pref_ext:
+                s += 2
+            if "low_poly_retro" in want_styles and "cryptovoxels" in fn:
+                s += 5
+            if "male" in want_styles and "masc" in fn:
+                s += 5
+            if ("female" in want_styles or "anime" in want_styles) and ("fem" in fn or "constraint" in fn):
+                s += 4
+            if want_vrm1 and ("vrm1" in fn or "seed-san" in fn):
+                s += 5
+            if "mascot_creature" in want_styles and "seed-san" in fn:
+                s += 4
+            picked.append((s, a))
+        picked.sort(key=lambda x: (-x[0], x[1]["file_name"]))
+        print("\n## Directly Accessible Local `.vrm` / `.fbx` Files (Ready to Open Now)")
+        for _sc, a in picked[:4]:
+            tris = f"{a['triangle_count']:,} tris" if a.get("triangle_count") else a["extension"]
+            print(f"- `{a['file_name']}` ({tris}) -> `{a['resolved_path']}`")
     return 0
 
 
@@ -496,6 +703,9 @@ def main() -> int:
     parser.add_argument("--inspect", type=int, metavar="ITEM_ID", help="Show full dossier for one Booth item ID")
     parser.add_argument("--brief", type=str, help="Natural-language 3D character brief matcher")
     parser.add_argument("--stats", action="store_true", help="Show catalog statistics & polycount budgets")
+    parser.add_argument("--local-assets", action="store_true", help="List directly accessible local .vrm/.fbx/.blend files (supports --ext, --q, --max-polys, --limit)")
+    parser.add_argument("--inspect-asset", type=str, metavar="NAME", help="Inspect full materials.json, texture paths, and specs for a local .fbx/.vrm asset")
+    parser.add_argument("--ext", type=str, help="Extension filter for --local-assets (e.g. vrm, fbx, blend)")
 
     parser.add_argument("--q", type=str, help="Keyword search (EN/JP/ID)")
     parser.add_argument(
@@ -541,6 +751,10 @@ def main() -> int:
 
     conn = open_db(args.db)
     try:
+        if args.inspect_asset:
+            return cmd_inspect_asset(conn, args.inspect_asset, args.json)
+        if args.local_assets:
+            return cmd_local_assets(conn, args.ext, args.q, args.max_polys, args.limit, args.json)
         if args.inspect is not None:
             return cmd_inspect(conn, args.inspect, args.json)
         if args.brief:

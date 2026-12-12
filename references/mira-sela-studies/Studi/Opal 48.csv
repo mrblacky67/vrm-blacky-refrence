@@ -1,0 +1,133 @@
+﻿Frame,Uji,Objek A,Objek B,Maks mm,Sudut utama,Depan,Kiri gambar 45,Kanan gambar 45,Profil -X,Profil +X,Atas 56,Belakang
+48,Rambut,Opal • Train 05,Opal • Train 06,653.12,Belakang,0.0,72.08,136.85,27.09,0.0,60.32,653.12
+48,Rambut,Opal • Train 04,Opal • Train 05,636.88,Belakang,52.01,9.09,221.24,246.39,0.0,61.49,636.88
+48,Rambut,Opal • Train 08,Opal • Train 09,624.68,Belakang,75.52,100.46,0.0,0.0,482.96,75.51,624.68
+48,Rambut,Opal • Train 06,Opal • Train 07,614.04,Belakang,0.0,146.97,16.62,196.55,0.0,38.57,614.04
+48,Rambut,Opal • Train 03,Opal • Train 04,611.21,Belakang,80.07,0.0,55.8,227.25,0.0,64.76,611.21
+48,Rambut,Opal • Train 07,Opal • Train 08,609.45,Belakang,36.62,190.59,0.0,0.0,565.14,72.48,609.45
+48,Rambut,Opal • Train 09,Opal • Train 10,564.81,Belakang,0.0,0.0,0.0,0.0,282.53,96.11,564.81
+48,Rambut,Opal • Train 02,Opal • Train 03,545.55,Belakang,11.75,0.0,1.72,382.48,0.0,67.72,545.55
+48,Rambut,Opal • Train 01,Opal • Train 02,506.99,Belakang,99.07,171.64,0.0,311.67,0.0,83.55,506.99
+48,Rambut,Opal • Train 10,Opal • Train 11,480.44,Belakang,138.56,0.0,208.72,0.0,269.7,112.62,480.44
+48,Rambut,Opal • Train 00,Opal • Flank.R,404.69,Belakang,128.03,341.19,16.45,288.07,0.0,72.14,404.69
+48,Rambut,Opal • Train 00,Opal • Train 01,377.8,Belakang,119.67,131.52,10.65,259.2,6.93,136.55,377.8
+48,Rambut,Opal • Train 12,Opal • Flank.L,370.02,Kanan gambar 45,158.5,30.64,370.02,0.0,291.03,111.94,324.44
+48,Rambut,Opal • Train 11,Opal • Train 12,291.72,Profil +X,75.72,19.52,197.69,0.0,291.72,155.42,273.87
+48,Rambut,Opal • Train 00,Opal • Feather tip.R,160.51,Kiri gambar 45,0.0,160.51,0.0,0.0,0.0,29.58,0.0
+48,Rambut,Opal • Train 12,Opal • Feather tip.L,156.69,Kanan gambar 45,0.0,0.0,156.69,0.0,0.0,20.32,0.0
+48,Rambut,Opal • Crown ridge.L,Opal • Train 12,148.69,Profil +X,17.51,0.0,104.11,0.0,148.69,96.86,0.0
+48,Rambut,Opal • Crown ridge.R,Opal • Train 00,145.52,Profil -X,0.0,100.1,0.0,145.52,0.0,43.32,0.0
+48,Rambut,Opal • Train 10,Opal • Nape.L,119.43,Belakang,0.0,0.0,107.13,0.0,2.88,0.0,119.43
+48,Rambut,Opal • Cameo.L,Opal • Sidefall.L,117.24,Atas 56,0.0,0.0,71.39,0.0,87.91,117.24,0.0
+48,Rambut,Opal • Cameo.R,Opal • Sidefall.R,116.56,Profil -X,0.0,27.36,0.0,116.56,0.0,4.45,0.0
+48,Rambut,Opal • Train 01,Opal • Flank.R,113.26,Belakang,69.1,0.0,27.06,16.21,0.0,0.0,113.26
+48,Rambut,Opal • Part.L,Opal • Sidefall.L,112.64,Atas 56,60.79,0.0,100.98,0.0,71.46,112.64,0.0
+48,Rambut,Opal • Part.R,Opal • Crown ridge.R,102.52,Profil -X,1.12,60.5,0.0,102.52,0.0,86.9,0.0
+48,Rambut,Opal • Part.R,Opal • Sidefall.R,102.14,Atas 56,35.29,89.56,0.0,83.93,0.0,102.14,0.0
+48,Rambut,Opal • Train 11,Opal • Nape.L,99.25,Belakang,64.32,0.0,0.0,0.0,0.0,0.0,99.25
+48,Rambut,Opal • Arc • right,Opal • Cameo.R,97.0,Atas 56,52.53,83.25,0.0,91.04,0.0,97.0,0.0
+48,Rambut,Opal • Crescent • base,Opal • Arc • right,96.43,Atas 56,42.48,12.19,6.47,0.0,0.0,96.43,0.0
+48,Rambut,Opal • Crescent • base,Opal • Crescent • centre,95.91,Atas 56,46.27,41.65,0.0,52.09,0.0,95.91,0.0
+48,Rambut,Opal • Train 11,Opal • Flank.L,95.29,Depan,95.29,0.0,0.0,0.0,0.37,0.0,43.99
+48,Rambut,Opal • Sweep • long,Opal • Crown • layered,94.47,Kanan gambar 45,80.7,37.79,94.47,0.0,82.62,83.13,0.15
+48,Rambut,Opal • Sweep • long,Opal • Cameo.L,85.86,Atas 56,65.54,0.0,76.73,0.0,65.11,85.86,0.0
+48,Rambut,Opal • Train 03,Opal • Nape.R,82.43,Belakang,0.0,0.0,0.0,12.84,0.0,0.0,82.43
+48,Rambut,Opal • Train 01,Opal • Nape.R,76.22,Depan,76.22,42.65,0.0,30.1,0.0,0.0,49.63
+48,Rambut,Opal • Train 02,Opal • Nape.R,75.88,Belakang,0.0,37.0,0.0,48.77,0.0,0.0,75.88
+48,Rambut,Opal • Part.L,Opal • Crown ridge.L,73.05,Profil +X,3.18,0.0,43.45,0.0,73.05,28.18,0.0
+48,Rambut,Opal • Sweep • low,Opal • Crown • layered,72.7,Atas 56,57.65,55.89,28.62,0.0,0.0,72.7,0.12
+48,Rambut,Opal • Train 00,Opal • Outer slip.R,70.75,Profil -X,43.54,66.43,0.0,70.75,0.0,14.79,29.94
+48,Rambut,Opal • Sidefall.R,Opal • Parted lock.R,70.16,Profil -X,31.33,53.06,0.0,70.16,0.0,17.06,0.0
+48,Rambut,Opal • Sidefall.L,Opal • Parted lock.L,65.02,Profil +X,41.0,0.0,57.86,0.0,65.02,20.77,0.0
+48,Rambut,Opal • Train 12,Opal • Outer slip.L,63.8,Kanan gambar 45,43.46,0.0,63.8,0.0,57.96,15.87,32.94
+48,Rambut,Opal • Crescent • centre,Opal • Crescent • thread,63.74,Profil -X,56.71,57.46,0.33,63.74,0.0,18.49,0.0
+48,Rambut,Opal • Feather tip.L,Opal • Outer line.L,58.31,Profil +X,0.0,0.0,41.98,0.0,58.31,0.0,0.0
+48,Rambut,Opal • Cameo • bevel.R,Opal • Cheek underlay.R,57.54,Kanan gambar 45,0.0,0.0,57.54,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 09,Opal • Nape.L,53.72,Belakang,0.0,0.0,0.0,0.0,2.4,0.0,53.72
+48,Rambut,Opal • Flank.R,Opal • Outer slip.R,41.93,Belakang,31.24,0.0,0.0,0.0,0.0,0.0,41.93
+48,Rambut,Opal • Cameo.L,Opal • Parted lock.L,41.07,Kanan gambar 45,34.74,5.46,41.07,0.0,31.83,21.94,0.0
+48,Rambut,Opal • Cameo.R,Opal • Parted lock.R,39.04,Kiri gambar 45,26.84,39.04,0.0,30.13,0.0,18.89,0.0
+48,Rambut,Opal • Sweep • low,Opal • Crescent • centre,36.64,Atas 56,6.82,0.26,0.0,0.0,0.0,36.64,0.0
+48,Rambut,Opal • Cameo • bevel.L,Opal • Cheek underlay.L,34.64,Kiri gambar 45,1.89,34.64,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Sweep • low,Opal • Sweep • split,34.57,Kiri gambar 45,16.51,34.57,15.6,0.0,0.0,11.62,0.0
+48,Rambut,Opal • Feather tip.R,Opal • Outer line.R,30.29,Kiri gambar 45,0.0,30.29,0.0,1.71,0.0,0.0,0.0
+48,Rambut,Opal • Crown ridge.R,Opal • Sidefall.R,24.52,Profil -X,0.0,19.37,0.0,24.52,0.0,0.0,0.0
+48,Rambut,Opal • Crown ridge.L,Opal • Sidefall.L,23.71,Profil +X,0.0,0.0,23.6,0.0,23.71,0.0,0.0
+48,Rambut,Opal • Train 00,Opal • Outer line.R,23.4,Kiri gambar 45,0.0,23.4,0.0,13.86,0.0,0.0,0.0
+48,Rambut,Opal • Flank.L,Opal • Outer slip.L,21.4,Depan,21.4,0.0,0.0,0.0,0.0,0.0,7.84
+48,Rambut,Opal • Train 12,Opal • Whisper.L,20.41,Profil +X,13.89,0.0,14.97,0.0,20.41,0.15,0.0
+48,Rambut,Opal • Sweep • long,Opal • Sweep • split,19.72,Depan,19.72,0.0,18.74,0.0,0.0,10.09,0.0
+48,Rambut,Opal • Flank.L,Opal • Feather tip.L,18.26,Kanan gambar 45,0.0,0.0,18.26,0.0,13.15,18.08,0.0
+48,Rambut,Opal • Train 00,Opal • Whisper.R,16.58,Kiri gambar 45,13.4,16.58,0.0,15.43,0.0,0.4,0.0
+48,Rambut,Opal • Flank.R,Opal • Feather tip.R,14.4,Atas 56,0.0,4.89,0.0,0.0,0.0,14.4,0.0
+48,Rambut,Opal • Sidefall.R,Opal • Filament.R,12.99,Profil -X,2.36,7.33,0.0,12.99,0.0,1.7,0.0
+48,Rambut,Opal • Sidefall.L,Opal • Filament.L,12.75,Profil +X,3.86,0.0,8.31,0.0,12.75,3.37,0.0
+48,Rambut,Opal • Cameo.L,Opal • Cameo • split.L,12.16,Kiri gambar 45,11.09,12.16,10.61,0.0,9.34,7.22,0.0
+48,Rambut,Opal • Crown • layered,Opal • Sweep • split,10.8,Kiri gambar 45,0.0,10.8,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Arc • base,Opal • Sweep • long,10.56,Kiri gambar 45,0.0,10.56,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo.R,Opal • Cameo • split.R,10.49,Depan,10.49,9.93,8.68,8.51,0.0,4.56,0.0
+48,Rambut,Opal • Cheek underlay.L,Opal • Inside filament.L,9.61,Depan,9.61,1.5,1.41,0.0,0.0,3.24,0.0
+48,Rambut,Opal • Cheek underlay.R,Opal • Inside filament.R,9.01,Depan,9.01,1.61,1.56,0.0,0.0,2.32,0.0
+48,Rambut,Opal • Part.L,Opal • Loose halo.L,8.97,Profil +X,7.88,0.0,7.16,0.0,8.97,4.49,0.0
+48,Rambut,Opal • Arc • right,Opal • Silk • edge,7.13,Kanan gambar 45,0.0,0.0,7.13,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cheek underlay.R,Opal • Sidefall.R,6.49,Kanan gambar 45,0.0,0.0,6.49,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Crown filament.R,Opal • Cameo.R,5.13,Atas 56,1.45,2.79,0.0,2.13,0.0,5.13,0.0
+48,Rambut,Opal • Arc • base,Opal • Sweep • low,4.05,Profil +X,0.0,0.0,1.71,0.0,4.05,0.0,0.0
+48,Rambut,Opal • Part.R,Opal • Loose halo.R,3.89,Kiri gambar 45,0.0,3.89,0.0,3.23,0.0,1.47,0.0
+48,Rambut,Opal • Crescent • base,Opal • Crescent • thread,3.87,Profil -X,0.0,0.91,0.0,3.87,0.0,0.0,0.0
+48,Rambut,Opal • Arc • base,Opal • Flank.L,2.08,Atas 56,0.63,0.0,0.0,0.0,0.0,2.08,0.0
+48,Rambut,Opal • Flank.L,Opal • Flank.R,1.68,Atas 56,0.0,0.0,0.0,0.0,0.0,1.68,0.0
+48,Rambut,Opal • Crown filament.R,Opal • Cameo.L,1.4,Atas 56,0.76,0.0,0.65,0.0,0.86,1.4,0.0
+48,Rambut,Opal • Crown filament.L,Opal • Train 12,1.33,Atas 56,0.0,0.0,0.88,0.0,0.63,1.33,1.13
+48,Rambut,Opal • Crown filament.L,Opal • Train 11,1.16,Atas 56,0.0,0.0,0.0,0.0,0.7,1.16,0.0
+48,Rambut,Opal • Arc • base,Opal • Flank.R,0.65,Atas 56,0.0,0.0,0.0,0.0,0.0,0.65,0.0
+48,Rambut,Opal • Arc • base,Opal • Cameo • bevel.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Arc • base,Opal • Sweep • split,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo • bevel.L,Opal • Parted lock.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo • bevel.L,Opal • Sidefall.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo • bevel.R,Opal • Parted lock.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo • bevel.R,Opal • Sidefall.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo.L,Opal • Cameo • bevel.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo.L,Opal • Cheek underlay.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo.R,Opal • Cameo • bevel.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cameo.R,Opal • Cheek underlay.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cheek underlay.L,Opal • Parted lock.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cheek underlay.L,Opal • Sidefall.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Cheek underlay.R,Opal • Parted lock.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Crown filament.R,Opal • Sidefall.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Crown ridge.L,Opal • Flank.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Crown ridge.L,Opal • Outer slip.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Crown ridge.R,Opal • Flank.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Crown ridge.R,Opal • Outer slip.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Flank.L,Opal • Nape.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Flank.L,Opal • Whisper.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Flank.R,Opal • Nape.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Flank.R,Opal • Whisper.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Loose halo.L,Opal • Sidefall.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Loose halo.R,Opal • Sidefall.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Outer slip.L,Opal • Whisper.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Outer slip.R,Opal • Whisper.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Part.L,Opal • Cameo • bevel.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Part.L,Opal • Cheek underlay.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Part.L,Opal • Parted lock.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Part.R,Opal • Cameo • bevel.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Part.R,Opal • Cheek underlay.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Part.R,Opal • Parted lock.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Sweep • low,Opal • Sweep • long,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 00,Opal • Nape.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 00,Opal • Train 02,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 01,Opal • Outer slip.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 01,Opal • Train 03,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 02,Opal • Train 04,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 03,Opal • Train 05,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 04,Opal • Nape.R,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 04,Opal • Train 06,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 05,Opal • Train 07,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 06,Opal • Train 08,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 07,Opal • Train 09,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 08,Opal • Nape.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 08,Opal • Train 10,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 09,Opal • Train 11,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 10,Opal • Train 12,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 11,Opal • Outer slip.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+48,Rambut,Opal • Train 12,Opal • Nape.L,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
