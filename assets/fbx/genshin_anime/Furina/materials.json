@@ -1,0 +1,403 @@
+{
+  "slug": "Furina",
+  "name": "Furina",
+  "collection": "genshin_anime",
+  "style": "anime_game_medium_female_girl",
+  "body_archetype": "medium_female_girl",
+  "weapon_class": "sword",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Furina",
+  "fbx_file": "Furina.fbx",
+  "fbx_size_bytes": 2271264,
+  "embed_textures": false,
+  "mesh_count": 22,
+  "triangle_count": 44162,
+  "vertex_count": 33331,
+  "bone_count": 111,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+SkirtF L A61",
+    "+SkirtF R A61",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+VisionPelvisF R B31",
+    "+BowknotF R B31",
+    "+BowknotF R B41",
+    "+BowknotF R B51",
+    "+PendantF R B31",
+    "Bip001 Spine1",
+    "+BowknotB L B51",
+    "+BowknotB L B31",
+    "+BowknotB L B41",
+    "+HemB L B31",
+    "+HemB L B32",
+    "+HemB L B33",
+    "+LetB L A51",
+    "+HemB L A71",
+    "+HemB L A72",
+    "+HemB L A73"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 7,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Girl_Sword_Furina_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7551,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Sword_Furina_Mat_Dress",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7551,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Sword_Furina_Mat_Effect",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7879,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_EffectHair_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_EffectHair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_EffectHair_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_EffectHair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Sword_Furina_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Sword_Furina_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7879,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Furina_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Sword_Furina_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "miHoYoDiffuse",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 1141208
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 574778
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 39962
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 620
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_EffectHair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 657654
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_EffectHair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 124206
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 249152
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 828466
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 489414
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 34191
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Furina_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 706
+    },
+    {
+      "file": "textures/Avatar_Girl_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 152578
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    }
+  ],
+  "shader_material_jsons": [],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.8,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

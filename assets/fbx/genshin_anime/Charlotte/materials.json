@@ -1,0 +1,299 @@
+{
+  "slug": "Charlotte",
+  "name": "Charlotte",
+  "collection": "genshin_anime",
+  "style": "anime_game_medium_female_girl",
+  "body_archetype": "medium_female_girl",
+  "weapon_class": "catalyst",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Charlotte",
+  "fbx_file": "Charlotte.fbx",
+  "fbx_size_bytes": 1632352,
+  "embed_textures": false,
+  "mesh_count": 7,
+  "triangle_count": 26196,
+  "vertex_count": 21433,
+  "bone_count": 102,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+HemS L C01",
+    "+HemS L C02",
+    "+HemS L C03",
+    "+LegBagS L F01",
+    "+LetF L B01",
+    "+LetF L C01",
+    "+LetF L C11",
+    "+SkirtB L D61",
+    "+SkirtB R D61",
+    "+SkirtF L D61",
+    "+SkirtF R D61",
+    "+SkirtS L D61",
+    "+SkirtS R D61",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "+TrouserF L A11",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "+TrouserF R A11",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "Bip001 Spine1",
+    "Bip001 Spine2",
+    "+AmiceB CB A11"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 3,
+  "materials": [
+    {
+      "name": "Avatar_Girl_Catalyst_Charlotte_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6967,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Catalyst_Charlotte_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Girl_Catalyst_Charlotte_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Charlotte_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Girl_Catalyst_Charlotte_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Charlotte_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Catalyst_Charlotte_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Catalyst_Charlotte_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Catalyst_Charlotte_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Girl_Catalyst_Charlotte_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Charlotte_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Catalyst_Charlotte_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Catalyst_Charlotte_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 553590
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 277046
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 466723
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 492
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 264766
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 701095
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 329382
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 421508
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Charlotte_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 469
+    },
+    {
+      "file": "textures/Avatar_Girl_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 152578
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    }
+  ],
+  "shader_material_jsons": [],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.7,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

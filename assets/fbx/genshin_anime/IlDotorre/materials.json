@@ -1,0 +1,328 @@
+{
+  "slug": "IlDotorre",
+  "name": "IlDotorre",
+  "collection": "genshin_anime",
+  "style": "anime_game_tall_male",
+  "body_archetype": "tall_male",
+  "weapon_class": "claymore",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/IlDotorre",
+  "fbx_file": "IlDotorre.fbx",
+  "fbx_size_bytes": 1493584,
+  "embed_textures": false,
+  "mesh_count": 4,
+  "triangle_count": 24577,
+  "vertex_count": 21317,
+  "bone_count": 101,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "+LetB L A01",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "+LetB R A01",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+SkirtB L C01",
+    "+SkirtB L C02",
+    "+SkirtB L C03",
+    "+SkirtB R C01",
+    "+SkirtB R C02",
+    "+SkirtB R C03",
+    "+SkirtF L C01",
+    "+SkirtF L C02",
+    "+SkirtF R C01",
+    "+SkirtF R C02",
+    "Bip001 Spine1",
+    "Bip001 Spine2",
+    "+AmiceB R G21",
+    "+AmiceB R G31",
+    "+AmiceB R G41",
+    "+AmiceB R G51"
+  ],
+  "shape_key_count": 17,
+  "shape_keys": [
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "Avatar_Male_Claymore_IlDotorre_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7172,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Claymore_IlDotorre_Mat_Dress",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7172,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Claymore_IlDotorre_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Claymore_IlDotorre_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7172,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Hair_Normalmap.png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Claymore_IlDotorre_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Male_Claymore_IlDotorre_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "miHoYoDiffuse",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Lady_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 105314
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 330423
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 762411
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 377950
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 715
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Body_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 88905
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 1150771
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 594841
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 195175
+    },
+    {
+      "file": "textures/Avatar_Male_Claymore_IlDotorre_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 472
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    }
+  ],
+  "shader_material_jsons": [],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.9,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

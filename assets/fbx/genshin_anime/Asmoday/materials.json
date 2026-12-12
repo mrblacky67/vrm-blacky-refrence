@@ -1,0 +1,381 @@
+{
+  "slug": "Asmoday",
+  "name": "Asmoday",
+  "collection": "genshin_anime",
+  "style": "anime_game_anime_humanoid",
+  "body_archetype": "anime_humanoid",
+  "weapon_class": "",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Asmoday",
+  "fbx_file": "Asmoday.fbx",
+  "fbx_size_bytes": 2042704,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 32394,
+  "vertex_count": 22960,
+  "bone_count": 160,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "fuzhuL",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "transform2",
+    "Bip001 Spine",
+    "+SkirtB CB A01",
+    "+SkirtB CB A02",
+    "+SkirtB CB A03",
+    "+SkirtB CB A04",
+    "+SkirtB CB A11",
+    "+SkirtB CB A12",
+    "+SkirtS L A13",
+    "+SkirtS L A14",
+    "+SkirtS L A15",
+    "+SkirtS L A16",
+    "+SkirtS L E01",
+    "+SkirtS R A13",
+    "+SkirtS R A14",
+    "+SkirtS R A15",
+    "+SkirtS R A16",
+    "+SkirtS R E01"
+  ],
+  "shape_key_count": 45,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 7,
+  "materials": [
+    {
+      "name": "Monster_Asmoda_Hand_Eff_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Monster_Asmoday_Hand_Tex_Eff.png",
+          "filepath": "Monster_Asmoday_Hand_Tex_Eff.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "image_name": "Monster_Asmoday_Hand_Tex_Eff.png.001",
+          "filepath": "Monster_Asmoday_Hand_Tex_Eff.png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster_Asmoday_Body_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.8,
+      "textures": [
+        {
+          "image_name": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "filepath": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_Asmoday_Body_Tex_Diffuse.png.001",
+          "filepath": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster_Asmoday_Dress_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "filepath": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_Asmoday_Body_Tex_Diffuse.png.002",
+          "filepath": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster_Asmoday_Eye_Eff_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": []
+    },
+    {
+      "name": "Monster_Asmoday_Face_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Monster_Asmoday_Face_Tex_Diffuse.png",
+          "filepath": "Monster_Asmoday_Face_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_Asmoday_Face_Tex_Diffuse.png.001",
+          "filepath": "Monster_Asmoday_Face_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster_Asmoday_Hair_Mat",
+      "use_nodes": true,
+      "base_color": [
+        0.9485,
+        0.8924,
+        0.8718,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Monster_Asmoday_Hair_Tex_Diffuse.png",
+          "filepath": "Monster_Asmoday_Hair_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_Asmoday_Hair_Tex_Diffuse.png.001",
+          "filepath": "Monster_Asmoday_Hair_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster_Asmoday_Star_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "filepath": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_Asmoday_Body_Tex_Diffuse.png.003",
+          "filepath": "Monster_Asmoday_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Lady_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 136099
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 13027
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Eff_Mask_06_Clamp.png",
+      "role": "other",
+      "size_bytes": 6815
+    },
+    {
+      "file": "textures/Eff_Noise_05.png",
+      "role": "other",
+      "size_bytes": 100209
+    },
+    {
+      "file": "textures/Enviro_MilkyWay_Cloud.png",
+      "role": "other",
+      "size_bytes": 225037
+    },
+    {
+      "file": "textures/Enviro_Stars_Big_2Channel.png",
+      "role": "other",
+      "size_bytes": 61116
+    },
+    {
+      "file": "textures/Monster_Asmoday_Body_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 167553
+    },
+    {
+      "file": "textures/Monster_Asmoday_Body_Tex_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 313426
+    },
+    {
+      "file": "textures/Monster_Asmoday_Body_Tex_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 654
+    },
+    {
+      "file": "textures/Monster_Asmoday_Face_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 103900
+    },
+    {
+      "file": "textures/Monster_Asmoday_Hair_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 80828
+    },
+    {
+      "file": "textures/Monster_Asmoday_Hand_Mask_Tex_Eff.png",
+      "role": "other",
+      "size_bytes": 4235
+    },
+    {
+      "file": "textures/Monster_Asmoday_Hand_Tex_Eff.png",
+      "role": "other",
+      "size_bytes": 15523
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Monster_Asmoda_Hand_Eff_Mat.json",
+    "shader_materials/Monster_Asmoday_Body_Mat.json",
+    "shader_materials/Monster_Asmoday_Dress_Mat.json",
+    "shader_materials/Monster_Asmoday_Eye_Eff_Mat.json",
+    "shader_materials/Monster_Asmoday_Face_Mat.json",
+    "shader_materials/Monster_Asmoday_Hair_Mat.json",
+    "shader_materials/Monster_Asmoday_Star_Mat.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 3.156,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

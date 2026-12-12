@@ -1,0 +1,332 @@
+{
+  "slug": "Kinich",
+  "name": "Kinich",
+  "collection": "genshin_anime",
+  "style": "anime_game_medium_male_boy",
+  "body_archetype": "medium_male_boy",
+  "weapon_class": "claymore",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Kinich",
+  "fbx_file": "Kinich.fbx",
+  "fbx_size_bytes": 2032448,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 31297,
+  "vertex_count": 29820,
+  "bone_count": 123,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+HemF L A02",
+    "+HemF L A03",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "+KneeF L A01",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "+KneeF R A01",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+SpineTwistF CF A01",
+    "+SkirtB CB B01",
+    "+LetF CB A11",
+    "+SkirtB CB B02",
+    "+SkirtB L A01",
+    "+SkirtB L A02",
+    "+SkirtB R A01",
+    "+SkirtB R A02",
+    "+SkirtF CF A01",
+    "+SkirtF L A01",
+    "+SkirtF L A11",
+    "+SkirtF R A01",
+    "+SkirtF R A11",
+    "+SkirtS L A01"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 4,
+  "materials": [
+    {
+      "name": "Avatar_Boy_Claymore_Kinich_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7172,
+      "textures": [
+        {
+          "image_name": "Avatar_Boy_Claymore_Kinich_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Boy_Claymore_Kinich_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Claymore_Kinich_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Boy_Claymore_Kinich_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Claymore_Kinich_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Boy_Claymore_Kinich_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Boy_Claymore_Kinich_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Boy_Claymore_Kinich_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Boy_Claymore_Kinich_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Claymore_Kinich_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Boy_Claymore_Kinich_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Boy_Claymore_Kinich_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7172,
+      "textures": [
+        {
+          "image_name": "Avatar_Boy_Claymore_Kinich_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Boy_Claymore_Kinich_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Claymore_Kinich_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Boy_Claymore_Kinich_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Claymore_Kinich_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Boy_Claymore_Kinich_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Boy01_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 152416
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 720758
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 302184
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 409153
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 576
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 299224
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 767210
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 366196
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 469505
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 640
+    },
+    {
+      "file": "textures/Avatar_Boy_Claymore_Kinich_Tex_Mask.png",
+      "role": "other",
+      "size_bytes": 53849
+    },
+    {
+      "file": "textures/Avatar_Tex_Face01_Shadow.png",
+      "role": "diffuse",
+      "size_bytes": 15731
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Eff_Avatar_Kinich_Nyx_Ramp_NoStream.png",
+      "role": "shadow_ramp",
+      "size_bytes": 255
+    },
+    {
+      "file": "textures/Eff_Avatar_NyxState_Bit.png",
+      "role": "other",
+      "size_bytes": 21831
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Boy_Claymore_Kinich_Mat_Body.json",
+    "shader_materials/Avatar_Boy_Claymore_Kinich_Mat_Face.json",
+    "shader_materials/Avatar_Boy_Claymore_Kinich_Mat_Hair.json",
+    "shader_materials/Avatar_Default_Mat.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.7,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

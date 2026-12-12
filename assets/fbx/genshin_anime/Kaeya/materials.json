@@ -1,0 +1,300 @@
+{
+  "slug": "Kaeya",
+  "name": "Kaeya",
+  "collection": "genshin_anime",
+  "style": "anime_game_tall_male",
+  "body_archetype": "tall_male",
+  "weapon_class": "sword",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Kaeya",
+  "fbx_file": "Kaeya.fbx",
+  "fbx_size_bytes": 1325376,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 19055,
+  "vertex_count": 16830,
+  "bone_count": 86,
+  "bone_names_sample": [
+    "Bip001",
+    "Bip001 Pelvis",
+    "Bip001 Spine",
+    "Bip001 Spine1",
+    "Bip001 Spine2",
+    "Bip001 Neck",
+    "Bip001 Head",
+    "+EyeBone L A01",
+    "+HairS R A01",
+    "+EyeBone R A01",
+    "+ToothBone D A01",
+    "+ToothBone U A01",
+    "Bip001 L Clavicle",
+    "Bip001 L UpperArm",
+    "+UpperArmTwist L A02",
+    "+UpperArmTwist L A01",
+    "Bip001 L Forearm",
+    "Bip001 L Hand",
+    "Bip001 L Finger4",
+    "Bip001 L Finger41",
+    "Bip001 L Finger42",
+    "Bip001 L Finger3",
+    "Bip001 L Finger31",
+    "Bip001 L Finger32",
+    "Bip001 L Finger2",
+    "Bip001 L Finger21",
+    "Bip001 L Finger22",
+    "Bip001 L Finger1",
+    "Bip001 L Finger11",
+    "Bip001 L Finger12"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Male_Sword_Kaeya_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Sword_Kaeya_Mat_Dress",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Sword_Kaeya_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Sword_Kaeya_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Male_Sword_Kaeya_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_Kaeya_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Male_Sword_Kaeya_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Sword_Kaeya_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.9,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Sword_Kaeya_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Male_Sword_Kaeya_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_Kaeya_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Male_Sword_Kaeya_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Male_Sword_Kaeya_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 76449
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_Kaeya_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 139011
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_Kaeya_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 532
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_Kaeya_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 8823
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_Kaeya_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 262350
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_Kaeya_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 229472
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_Kaeya_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 321
+    },
+    {
+      "file": "textures/Avatar_Male_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 107677
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Male_Sword_Kaeya_Mat_Body.json",
+    "shader_materials/Avatar_Male_Sword_Kaeya_Mat_Dress.json",
+    "shader_materials/Avatar_Male_Sword_Kaeya_Mat_Face.json",
+    "shader_materials/Avatar_Male_Sword_Kaeya_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.9,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

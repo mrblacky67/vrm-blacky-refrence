@@ -1,0 +1,411 @@
+{
+  "slug": "Emilie",
+  "name": "Emilie",
+  "collection": "genshin_anime",
+  "style": "anime_game_medium_female_girl",
+  "body_archetype": "medium_female_girl",
+  "weapon_class": "pole",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Emilie",
+  "fbx_file": "Emilie.fbx",
+  "fbx_size_bytes": 2021504,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 32059,
+  "vertex_count": 25795,
+  "bone_count": 122,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+SkirtB L A01",
+    "+SkirtB L A02",
+    "+SkirtB L A03",
+    "+SkirtB L A04",
+    "+SkirtB R A01",
+    "+SkirtB R A02",
+    "+SkirtB R A03",
+    "+SkirtB R A04",
+    "+SkirtF L D01",
+    "+SkirtF L D02",
+    "+SkirtF L D03",
+    "+SkirtF L D04",
+    "+SkirtF L F01",
+    "+SkirtF L B01",
+    "+SkirtF L C01",
+    "+SkirtF R A01",
+    "+SkirtF R A02",
+    "+SkirtF R A03",
+    "+SkirtF R A04",
+    "+SkirtS L A01",
+    "+SkirtS L A02",
+    "+SkirtS L A03",
+    "+SkirtS L A04",
+    "+SkirtS R A01",
+    "+SkirtS R A02",
+    "+SkirtS R A03",
+    "+SkirtS R A04",
+    "+VisionPelvisS R A01"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 6,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Girl_Pole_Emilie_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6232,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Pole_Emilie_Mat_Dress1",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6683,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Pole_Emilie_Mat_Dress2",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png.002",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Pole_Emilie_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Pole_Emilie_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6536,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 1074485
+    },
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 616903
+    },
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 295367
+    },
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 589
+    },
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 353418
+    },
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 1040329
+    },
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 492447
+    },
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 99545
+    },
+    {
+      "file": "textures/Avatar_Girl_Pole_Emilie_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 710
+    },
+    {
+      "file": "textures/Avatar_Girl_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 152578
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 13027
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Default_Mat.json",
+    "shader_materials/Avatar_Girl_Pole_Emilie_Mat_Body.json",
+    "shader_materials/Avatar_Girl_Pole_Emilie_Mat_Dress1.json",
+    "shader_materials/Avatar_Girl_Pole_Emilie_Mat_Dress2.json",
+    "shader_materials/Avatar_Girl_Pole_Emilie_Mat_Face.json",
+    "shader_materials/Avatar_Girl_Pole_Emilie_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.733,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

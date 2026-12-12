@@ -1,0 +1,313 @@
+{
+  "slug": "IlCapitano",
+  "name": "IlCapitano",
+  "collection": "genshin_anime",
+  "style": "anime_game_tall_male",
+  "body_archetype": "tall_male",
+  "weapon_class": "sword",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/IlCapitano",
+  "fbx_file": "IlCapitano.fbx",
+  "fbx_size_bytes": 1979120,
+  "embed_textures": false,
+  "mesh_count": 2,
+  "triangle_count": 33426,
+  "vertex_count": 33738,
+  "bone_count": 117,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+SkirtB L A01",
+    "+SkirtB L A02",
+    "+SkirtB L A03",
+    "+SkirtB R A01",
+    "+SkirtB R A02",
+    "+SkirtB R A03",
+    "+SkirtS L A01",
+    "+SkirtS L A02",
+    "+SkirtS L A03",
+    "+SkirtS R A01",
+    "+SkirtS R A02",
+    "+SkirtS R A03",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+LetS L A01",
+    "+LetS L A02",
+    "+LetS L A03",
+    "+LetS R A01",
+    "+LetS R A02",
+    "+LetS R A03"
+  ],
+  "shape_key_count": 0,
+  "shape_keys": [],
+  "material_count": 4,
+  "materials": [
+    {
+      "name": "Avatar_Male_Sword_IlCapitano_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7172,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            0,
+            0
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Sword_IlCapitano_Mat_Clothes",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.8268,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Clothes_Diffuse.png",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Clothes_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Clothes_Normalmap.png",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Clothes_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            0,
+            0
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Clothes_Diffuse.png.001",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Clothes_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Sword_IlCapitano_Mat_Dress",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7354,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            0,
+            0
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Sword_IlCapitano_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            0,
+            0
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Sword_IlCapitano_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Male_Sword_IlCapitano_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 757286
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 451246
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 355263
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 565
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Clothes_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 848741
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Clothes_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 547168
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Clothes_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 161963
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Clothes_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 548
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 748703
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 737837
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 264276
+    },
+    {
+      "file": "textures/Avatar_Male_Sword_IlCapitano_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 568
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Male_Sword_IlCapitano_Mat_Body.json",
+    "shader_materials/Avatar_Male_Sword_IlCapitano_Mat_Clothes.json",
+    "shader_materials/Avatar_Male_Sword_IlCapitano_Mat_Dress.json",
+    "shader_materials/Avatar_Male_Sword_IlCapitano_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 2.1,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

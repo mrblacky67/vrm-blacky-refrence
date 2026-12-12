@@ -1,0 +1,384 @@
+{
+  "slug": "Kachina",
+  "name": "Kachina",
+  "collection": "genshin_anime",
+  "style": "anime_game_chibi_short_female",
+  "body_archetype": "chibi_short_female",
+  "weapon_class": "pole",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Kachina",
+  "fbx_file": "Kachina.fbx",
+  "fbx_size_bytes": 2050256,
+  "embed_textures": false,
+  "mesh_count": 8,
+  "triangle_count": 35014,
+  "vertex_count": 28543,
+  "bone_count": 106,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+BunsB L A01",
+    "+BunsB R A01",
+    "+TailB CB A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "+KneeF L A01",
+    "+TrouserS L A01",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "+KneeF R A01",
+    "+TrouserS R A01",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+ClothB CB A01",
+    "+ClothB L A21",
+    "+ClothB L B01",
+    "+ClothB L B02",
+    "+ClothB L B03",
+    "+ClothB R A11",
+    "+ClothB R B01",
+    "+ClothB R B02",
+    "+ClothB R B03",
+    "+ClothFrontCtrlF CF A01",
+    "+ClothF L B01"
+  ],
+  "shape_key_count": 50,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Mouth_Diamond",
+    "Mouth_Wave",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid",
+    "Eye_Close"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Loli_Pole_Kachina_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Pole_Kachina_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Loli_Pole_Kachina_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Kachina_Tex_Body_Normal.png",
+          "filepath": "Avatar_Loli_Pole_Kachina_Tex_Body_Normal.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Kachina_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Pole_Kachina_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Pole_Kachina_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Pole_Kachina_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Loli_Pole_Kachina_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Kachina_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Pole_Kachina_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Pole_Kachina_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7172,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Pole_Kachina_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Loli_Pole_Kachina_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Kachina_Tex_Hair_Normal.png",
+          "filepath": "Avatar_Loli_Pole_Kachina_Tex_Hair_Normal.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Kachina_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Pole_Kachina_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SkillObj_Kachina_Top_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "SkillObj_Kachina_Top_Tex_Diffuse.png",
+          "filepath": "SkillObj_Kachina_Top_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "SkillObj_Kachina_Top_Tex_Diffuse.png.001",
+          "filepath": "SkillObj_Kachina_Top_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Loli01_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 127737
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 716192
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 419544
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Body_Mask.png",
+      "role": "other",
+      "size_bytes": 78094
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Body_Normal.png",
+      "role": "normalmap",
+      "size_bytes": 434510
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 583
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 339494
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 780383
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 349953
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Hair_Normal.png",
+      "role": "normalmap",
+      "size_bytes": 666263
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 526
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Kachina_Tex_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 416
+    },
+    {
+      "file": "textures/Avatar_Tex_Face01_Shadow.png",
+      "role": "diffuse",
+      "size_bytes": 15731
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Eff_Avatar_NyxState.png",
+      "role": "other",
+      "size_bytes": 325129
+    },
+    {
+      "file": "textures/SkillObj_Kachina_Top_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 659194
+    },
+    {
+      "file": "textures/SkillObj_Kachina_Top_Tex_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 114434
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Default_Mat.json",
+    "shader_materials/Avatar_Loli_Pole_Kachina_Mat_Body.json",
+    "shader_materials/Avatar_Loli_Pole_Kachina_Mat_Face.json",
+    "shader_materials/Avatar_Loli_Pole_Kachina_Mat_Hair.json",
+    "shader_materials/SkillObj_Kachina_Top_Mat.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.4,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "slug": "Iansan",
+  "name": "Iansan",
+  "collection": "genshin_anime",
+  "style": "anime_game_chibi_short_female",
+  "body_archetype": "chibi_short_female",
+  "weapon_class": "pole",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Iansan",
+  "fbx_file": "Iansan.fbx",
+  "fbx_size_bytes": 1942272,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 30962,
+  "vertex_count": 25243,
+  "bone_count": 131,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "+KneeF L A01",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "+KneeF R A01",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+SkirtB CB G02",
+    "+SkirtB CB G03",
+    "+SkirtB CB G04",
+    "+SkirtB L F02",
+    "+SkirtB L F03",
+    "+SkirtB L F04",
+    "+SkirtB R F02",
+    "+SkirtB R F03",
+    "+SkirtB R F04",
+    "+SkirtF CF A02",
+    "+SkirtF CF A03",
+    "+SkirtF CF A04",
+    "+SkirtF L B02",
+    "+SkirtF L B03",
+    "+SkirtF L B04",
+    "+SkirtF R B02"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Loli_Pole_Iansan_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Body_Normal.png",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Body_Normal.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Pole_Iansan_Mat_Dress",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Body_Normal.png",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Body_Normal.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Pole_Iansan_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Pole_Iansan_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Hair_Normal.png",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Hair_Normal.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Pole_Iansan_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Pole_Iansan_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Loli01_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 127737
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 696613
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 283229
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Body_Normal.png",
+      "role": "normalmap",
+      "size_bytes": 264403
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 642
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 213508
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 462990
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 276431
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Hair_Normal.png",
+      "role": "normalmap",
+      "size_bytes": 735234
+    },
+    {
+      "file": "textures/Avatar_Loli_Pole_Iansan_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 776
+    },
+    {
+      "file": "textures/Avatar_Tex_Face01_Shadow.png",
+      "role": "diffuse",
+      "size_bytes": 15731
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Default_Mat.json",
+    "shader_materials/Avatar_Loli_Pole_Iansan_Mat_Body.json",
+    "shader_materials/Avatar_Loli_Pole_Iansan_Mat_Dress.json",
+    "shader_materials/Avatar_Loli_Pole_Iansan_Mat_Face.json",
+    "shader_materials/Avatar_Loli_Pole_Iansan_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.4,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}
