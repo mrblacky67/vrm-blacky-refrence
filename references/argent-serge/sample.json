@@ -1,0 +1,17 @@
+[
+  {
+    "object": "Mantle",
+    "materials": {
+      "Onyx": "hood",
+      "Pearl": "ivory",
+      "Amethyst": "cape"
+    },
+    "uv": "Tailoring"
+  },
+  {
+    "object": "Strap",
+    "materials": {
+      "Graphite": "leather"
+    }
+  }
+]

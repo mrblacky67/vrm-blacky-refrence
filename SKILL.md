@@ -1,21 +1,29 @@
 ---
 name: vrm-blacky-reference
 description: >-
-  Perpustakaan langsung 132 file .fbx + 2 .vrm + 1 .pmx karakter 3D pure anime lengkap dengan
-  1.683 tekstur PNG, material & shader JSON (Pochi v1.2.0 VRChat 9 FBX + UV guides, Rossi MMD
-  PMX+FBX 51 tekstur NPR/SDF, 106 karakter anime game AAA gaya Genshin Impact lintas 5 arketipe
-  tubuh dengan Diffuse/Lightmap/Normalmap/Face SDF Lightmap/Shadow Ramp/MetalMap, 14 karakter
-  anime VTuber/VRoid, dan 2 sampel resmi VRM 1.0), bundel studi anatomi & rambut anime Mira Sela
-  (Rossi, Kurumi, Pochi, audit anti-pola Opal, dan skrip QA irisan rambut Blender cek_rambut.py),
-  serta database 959 model VRM gratis Booth.pm (SQLite + JSONL + CLI). Gunakan saat membuat
-  konsep, memodelkan wajah/rambut/badan, rigging Humanoid/SpringBone/PhysBones, shading anime
-  NPR/MToon/lilToon, atau mengaudit karakter 3D anime/VRM/VTuber/VRChat/game anime di Blender,
-  Unity, maupun VRoid.
+  Buat, revisi, atau audit karakter 3D anime di Blender dan Unity untuk VRM, VRChat, VTuber, MMD, atau game.
+  Terapkan standar kualitas Blacky dari Mira Sela Argent Serge untuk proporsi, wajah, rambut, busana berlapis,
+  tenunan kain, kulit, aksesori, rig, dan pemeriksaan gerak. Gunakan juga untuk mencari acuan model lokal,
+  shader anime, atau katalog VRM Booth. Cocok untuk permintaan seperti "bagusin baju", "tekstur kain tanpa
+  ganti warna", "rapihin clipping" dan "standar model 3D Blacky".
 ---
 
 # VRM Blacky Reference
 
-Skill lintas-agent khusus **pembuatan & revisi karakter 3D bergaya anime (VRM, VRChat, VTuber, MMD, dan game anime seperti Genshin Impact / HSR)** yang menyatukan tiga acuan langsung di disk:
+Gunakan **Mira Sela · Argent Serge** sebagai standar pengerjaan karakter 3D Blacky. Ikuti desain, palet, proporsi, batas performa, dan bagian yang diminta pengguna. Ambil kualitas sambungan, kedalaman bentuk, respons bahan terhadap cahaya, dan ketelitian uji geraknya. Buat identitas karakter sesuai brief.
+
+## Mulai dari masalah yang terlihat
+
+- **Model baru atau revisi bentuk.** Baca [standar model 3D](references/argent-serge/model.md). Nilai siluet tubuh, volume profil, tumpuan kostum dan jarak antarbagian sebelum menambah ornamen. Pakai studi Rossi, Kurumi dan Pochi untuk membandingkan teknik. Opal hanya contoh kesalahan.
+- **Kain polos, material, atau detail.** Baca [resep Serge dan contoh visual](references/argent-serge/README.md). Pada revisi tekstur, pertahankan bentuk, rig, UV utama dan warna dasar. Untuk material Principled di Blender gunakan [alat Serge](scripts/serge_materials.py) dengan daftar objek dan bahan yang eksplisit. Uji skala serat sebelum menerapkan.
+- **Rig, ekspresi, atau ekspor.** Baca bagian uji gerak di [standar model](references/argent-serge/model.md) dan [workflow VRM](references/vrm-character-workflow.md). Bedakan pose manual, animasi keyframe, dan simulasi yang benar-benar berjalan. Verifikasi shader di aplikasi tujuan bila ekspor termasuk permintaan.
+- **Pencarian referensi saja.** Langsung gunakan katalog di bawah. Pilih acuan yang menjawab masalah. Ambil ukuran dan teknik yang berguna, periksa izin aset sebelum memakai ulang atau membagikannya.
+
+## Bukti hasil
+
+Kerjakan revisi di salinan yang dapat diedit. Bandingkan sudut, cahaya dan pose yang sama, dari jarak pemakaian dan jarak dekat. Periksa lagi bagian yang tertutup dari depan. Buka ulang hasil, cek tekstur dan deformasi yang relevan, lalu sertakan file, gambar pembanding, serta batas pengujian yang tersisa.
+
+## Pustaka acuan
 
 1. **132 file biner `.fbx` + 2 `.vrm` + 1 `.pmx` pure anime + 1.683 tekstur PNG + `materials.json`** siap buka langsung di `assets/fbx/` dan `assets/samples/`:
    - **VRChat & MMD Benchmarks (`assets/fbx/vrchat_mmd_anime/`)**: **Pochi v1.2.0** (9 `.fbx`: `Pochi.fbx`, `Pochi_VRM.fbx`, `Pochi_Sotai.fbx`, `Pochi_Sotai_A.fbx`, `Pochi_Dress.fbx`, `Hair01–03.fbx`, `DoressForm.fbx` + 85 tekstur + `uv_guides/`) dan **Rossi** (`Rossi.fbx` rigged 441 bone + `Rossi.pmx` + 51 tekstur NPR/SDF/Normal/LUT).
@@ -40,7 +48,7 @@ Skill lintas-agent khusus **pembuatan & revisi karakter 3D bergaya anime (VRM, V
 | Cocokkan brief karakter baru dengan 959 katalog Booth + budget poligon + file lokal terdekat | Jalankan `python scripts/query_vrm.py --brief "<deskripsi karakter>" --limit 10` |
 | Bongkar struktur biner `.vrm` (tris, tinggi meter, bone Humanoid, BlendShape, SpringBone) | Jalankan `python scripts/vrm_assets.py inspect-file assets/samples/VRM1_Constraint_Twist_Sample.vrm` |
 
-## Perintah CLI Cepat (Python 3.10+ bawaan, tanpa `pip install`)
+## Katalog dan audit lewat CLI
 
 ```bash
 # 1. Jelajahi 132 file .fbx + .pmx + .vrm pure anime
@@ -60,10 +68,3 @@ python scripts/query_vrm.py --brief "karakter anime cewek rambut panjang vrm 1.0
 # 4. Audit irisan rambut Blender headless (dari studi Mira Sela)
 blender --background --factory-startup --disable-autoexec "model.blend" --python-exit-code 1 --python "references/mira-sela-studies/Studi/cek_rambut.py" -- --frames 1 24 48 --prefix "Hair • " --anchor "HairRig" --csv "audit_rambut.csv"
 ```
-
-## Alur kerja agent saat membuat atau merevisi karakter 3D anime
-
-1. **Kunci standar wajah, rambut & anti-pola lebih dulu.** Ikuti ukuran proporsi wajah (Rossi/Kurumi/Pochi), kedalaman rongga mata, struktur belahan/poni/pelipis, pembagian root rambut (`Front/Side/BackHairRoot`), pembauran weight paint 3–4 bone, dan hindari anti-pola Opal di [Standar Model Mira.md](references/mira-sela-studies/Standar%20Model%20Mira.md).
-2. **Buka `.fbx`/`.pmx` anime + tekstur/material pembanding langsung di Blender/Unity.** Gunakan **Pochi** (`Pochi_Sotai.fbx`, `Hair03.fbx`, `BodyMask01–03`), **Rossi** (`Rossi.fbx`/`Rossi.pmx`), arketipe Genshin (`Arlecchino`, `Raiden_Shogun`, `Kamisato_Ayaka`, `Nahida`, `Zhongli`, `Kaedehara_Kazuha`), atau base VTuber (`Sendagaya_Shibu`, `VRM1_Constraint_Twist_Sample`) untuk patokan skala meter, topologi wajah/rambut, UV, dan shader NPR/MToon.
-3. **Kunci budget teknis sesuai target platform.** Baca [arketipe & benchmark 3D](references/archetypes-and-benchmarks.md) dan [workflow karakter VRM](references/vrm-character-workflow.md).
-4. **Bangun bertahap & uji QA.** Evaluasi kepala polos tanpa rambut dari depan, 45°, dan profil sebelum membentuk volume rambut; lalu jalankan uji ekspresi (`Blink`/`Smile`), uji putar kepala ±12°, serta skrip `cek_rambut.py` bila memakai Blender.

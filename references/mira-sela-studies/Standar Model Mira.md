@@ -1,20 +1,22 @@
-﻿# Standar model Mira Sela
+# Standar model Mira Sela
 
 **Acuan teknis proyek • 12 Desember 2026**  
 [Studi Rossi dan Opal](Studi%20Rossi%20dan%20Opal.html) · [Studi Kurumi](Studi%20Kurumi.html) · [Studi Pochi](Studi%20Pochi.html) · [Lihat daftar irisan Opal](Studi/Opal%2048.csv)
 
 > **Opal adalah contoh yang harus dihindari.** Gunakan gambar dan ukuran Mira Sela versi Opal hanya untuk mengenali kesalahan lama. Jangan jadikan bentuk wajah, proporsi badan, susunan rambut, material atau rig Opal sebagai pola untuk Mira berikutnya.
 
-**Acuan untuk Mira baru**
+**Acuan teknik dan desain**
 
-- **Desain** mengikuti gambar pilihan pengguna. Rambut panjang pirang platinum dengan poni asimetris dan ujung melengkung di pipi, mata hijau zaitun, serta dagu lembut.
+Ikuti [standar model Argent Serge](../argent-serge/model.md) untuk bentuk, busana, detail dan gerak. Gunakan [panduan kain dan kulit](../argent-serge/README.md) saat mengerjakan material. Ukuran di studi lama adalah pembanding untuk versi yang diteliti.
+
+- **Desain** mengikuti brief terbaru. Rambut panjang platinum dan mata zaitun adalah contoh dari studi awal. Pertahankan identitas versi yang sedang direvisi.
 - **Rossi** untuk kedalaman profil wajah, komponen mata dan peralihan bobot rambut.
 - **Kurumi** untuk sambungan poni dan pelipis, bentuk ujung helai serta gerak kelopak.
 - **Pochi** untuk alur mesh rambut panjang, pembagian gerak, masker material dan kontrol ekspresi.
 
 Bangun bentuk Mira secara mandiri. Periksa sejak awal agar mata tidak menempel di kontur wajah, dagu tidak terlalu runcing, akar rambut tidak berkumpul di satu titik, dan ujung poni tidak menembus helai di sebelahnya.
 
-**Urutan kerja berikutnya**  
+**Untuk tahap pembentukan kepala**
 Mulai dari bentuk kepala baru tanpa rambut. Periksa profil sebelum membentuk volume utama rambut. Selesaikan perpotongan yang tampak, lalu periksa ekspresi, warna, dan gerak. Tunda kostum dan latar selama penilaian bentuk.
 
 ## 1. Wajah dari depan dan samping
@@ -111,7 +113,7 @@ Skrip menguji segitiga antarobjek, lalu menelusuri sinar dari titik tengah segme
 
 [Buka studi interaktif Kurumi](Studi%20Kurumi.html) · [Bandingkan ketiga model dari samping](Studi/Kurumi%20Rossi%20dan%20Opal.png)
 
-Rossi tetap menjadi acuan untuk garis wajah, pemisahan komponen mata dan pembauran bobot pada helai panjang. Gunakan Kurumi untuk merancang sambungan pada poni, bentuk rambut di pelipis dan gerak ekspresi tiap sisi. Ikuti desain pilihan pengguna untuk rambut panjang platinum, poni asimetris, mata hijau dan dagu lembut.
+Rossi tetap menjadi acuan untuk garis wajah, pemisahan komponen mata dan pembauran bobot pada helai panjang. Gunakan Kurumi untuk merancang sambungan pada poni, bentuk rambut di pelipis dan gerak ekspresi tiap sisi. Gunakan bentuk poni dan garis rahang dari desain pilihan pengguna.
 
 ### Teknik Kurumi untuk Mira baru
 
@@ -155,7 +157,7 @@ Nomor mengikuti akhiran nama `Channel` di FBX. Pasangan ini diuji manual di Blen
 
 [Buka studi interaktif](Studi%20Pochi.html) · [Bandingkan empat profil](Studi%20Pochi.html#7-1) · [Lihat peralihan bobot](Studi%20Pochi.html#3-1) · [Lihat uji tekuk](Studi%20Pochi.html#4-1) · [Periksa selisih empat bobot](Studi%20Pochi.html#4-3)
 
-**Keputusan untuk Mira.** Pertahankan rambut platinum, belahan pendek asimetris, ujung yang melengkung di pipi, mata zaitun, dan dagu lembut. Dari Pochi ambil cara menyusun bidang rambut panjang dan memisahkan geraknya. Gunakan Rossi untuk mengecek profil dan distribusi bobot, serta Kurumi untuk batas lapisan dan gerak kelopak.
+**Keputusan pada studi awal Mira.** Versi ini menguji rambut platinum, belahan pendek asimetris, ujung yang melengkung di pipi, mata zaitun dan dagu lembut. Dari Pochi ambil cara menyusun bidang rambut panjang dan memisahkan geraknya. Gunakan Rossi untuk mengecek profil dan distribusi bobot, serta Kurumi untuk batas lapisan dan gerak kelopak.
 
 ### Profil dan ekspresi
 

@@ -6,6 +6,18 @@ Cross-agent skill & perpustakaan referensi karakter 3D **pure anime** (VRChat, M
 
 ---
 
+## Standar pengerjaan karakter · Argent Serge
+
+Gunakan [standar model 3D Blacky](references/argent-serge/model.md) untuk menilai bentuk tubuh, profil wajah, rambut, konstruksi pakaian, aksesori dan gerak. [Panduan kain dan kulit](references/argent-serge/README.md) memuat 11 preset material, cara memeriksa UV dan contoh yang bisa dirender ulang di Blender.
+
+| Permukaan awal | Tenunan, pantulan dan butiran kulit |
+| --- | --- |
+| [![Sampel sebelum pemberian tekstur](references/argent-serge/base.png)](references/argent-serge/base.png) | [![Sampel dengan material Serge](references/argent-serge/finish.png)](references/argent-serge/finish.png) |
+
+Contoh pemakaian untuk agen
+
+> Pakai $vrm-blacky-reference buat memperbaiki bahan baju ini sesuai standar Argent Serge. Pertahankan warna, bentuk, rig dan UV asli. Periksa serat dari jarak dekat dan saat satu badan terlihat.
+
 ## Galeri Referensi Visual di Repositori
 
 ### 1. Acuan VRChat, MMD & VTuber / VRM 1.0 (`assets/fbx/vrchat_mmd_anime/`, `vtuber_anime/`, `assets/samples/`)
