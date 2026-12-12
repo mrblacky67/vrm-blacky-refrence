@@ -1,0 +1,564 @@
+{
+  "slug": "Mavuika",
+  "name": "Mavuika",
+  "collection": "genshin_anime",
+  "style": "anime_game_tall_female_lady",
+  "body_archetype": "tall_female_lady",
+  "weapon_class": "claymore",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Mavuika",
+  "fbx_file": "Mavuika.fbx",
+  "fbx_size_bytes": 2846928,
+  "embed_textures": false,
+  "mesh_count": 11,
+  "triangle_count": 47776,
+  "vertex_count": 38379,
+  "bone_count": 134,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+BunsB L A01",
+    "+BunsB R A01",
+    "+LetB CB A01",
+    "+ZipperB CB B01",
+    "+ZipperF CB B01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "+KneeF L A01",
+    "+UpThighTwistS L A01",
+    "Bip001 L Calf",
+    "+ShoesLetS L A01",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "+KneeF R A01",
+    "+UpThighTwistS R A01",
+    "Bip001 R Calf",
+    "+ShoesLetS R A01",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+SpineTwistF CB A01",
+    "Bip001 Spine1",
+    "Bip001 Spine2",
+    "+Breast L A01",
+    "+Breast R A01",
+    "+CoatB L A01",
+    "+CoatB R A01"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 10,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Lady_Claymore_Mavuika_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6127,
+      "textures": [
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Lady_Claymore_Mavuika_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Lady_Claymore_Mavuika_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Lady_Claymore_Mavuika_Mat_Leather",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6127,
+      "textures": [
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eff_Mavuika_Hair1",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": []
+    },
+    {
+      "name": "Eff_Mavuika_VAT1",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "miHoYoDiffuse",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "SkillObj_Mavuika_Glass_Eff_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": [
+        {
+          "image_name": "SkillObj_Mavuika_Glass_Diffuse.png",
+          "filepath": "SkillObj_Mavuika_Glass_Diffuse.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "image_name": "Eff_Mask_171.png",
+          "filepath": "Eff_Mask_171.png",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "image_name": "SkillObj_Mavuika_Glass_Diffuse.png.002",
+          "filepath": "SkillObj_Mavuika_Glass_Diffuse.png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SkillObj_Mavuika_Glass_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "SkillObj_Mavuika_Glass_Diffuse.png",
+          "filepath": "SkillObj_Mavuika_Glass_Diffuse.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "image_name": "Monster_Monolith_Ordinator_01_Tex_Ramp.png",
+          "filepath": "Monster_Monolith_Ordinator_01_Tex_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "SkillObj_Mavuika_Glass_Diffuse.png.001",
+          "filepath": "SkillObj_Mavuika_Glass_Diffuse.png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Lady01_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 123982
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 874849
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 746678
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 357682
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 383
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Body_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 209
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 280851
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 833079
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 373561
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 698686
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 586
+    },
+    {
+      "file": "textures/Avatar_Lady_Claymore_Mavuika_Tex_HairVat.png",
+      "role": "other",
+      "size_bytes": 121495
+    },
+    {
+      "file": "textures/Avatar_Tex_Face01_Shadow.png",
+      "role": "diffuse",
+      "size_bytes": 15731
+    },
+    {
+      "file": "textures/Avatar_Tex_Leather_Reflectmap.png",
+      "role": "other",
+      "size_bytes": 36661
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Eff_Avatar_NyxState.png",
+      "role": "other",
+      "size_bytes": 325129
+    },
+    {
+      "file": "textures/Eff_FireNoise_03_NoMipMap.png",
+      "role": "other",
+      "size_bytes": 413548
+    },
+    {
+      "file": "textures/Eff_Mask_171.png",
+      "role": "other",
+      "size_bytes": 7326
+    },
+    {
+      "file": "textures/Eff_Symbol_Mavuika_00.png",
+      "role": "other",
+      "size_bytes": 49425
+    },
+    {
+      "file": "textures/Eff_Symbol_Mavuika_Noise_00.png",
+      "role": "other",
+      "size_bytes": 72061
+    },
+    {
+      "file": "textures/Eff_Symbol_Mavuika_Ramp_00.png",
+      "role": "shadow_ramp",
+      "size_bytes": 160
+    },
+    {
+      "file": "textures/Eff_Symbol_Mavuika_Ramp_01.png",
+      "role": "shadow_ramp",
+      "size_bytes": 197
+    },
+    {
+      "file": "textures/Eff_Symbol_Mavuika_VAT_00.png",
+      "role": "other",
+      "size_bytes": 250654
+    },
+    {
+      "file": "textures/Eff_Symbol_Mavuika_VAT_01.png",
+      "role": "other",
+      "size_bytes": 295832
+    },
+    {
+      "file": "textures/Eff_Symbol_Mavuika_VAT_02.png",
+      "role": "other",
+      "size_bytes": 294270
+    },
+    {
+      "file": "textures/Monster_Monolith_Ordinator_01_Tex_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/SkillObj_Mavuika_Glass_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 192107
+    },
+    {
+      "file": "textures/SkillObj_Mavuika_Glass_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 111650
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Default_Mat.json",
+    "shader_materials/Avatar_Lady_Claymore_Mavuika_Mat_Body.json",
+    "shader_materials/Avatar_Lady_Claymore_Mavuika_Mat_Face.json",
+    "shader_materials/Avatar_Lady_Claymore_Mavuika_Mat_Hair.json",
+    "shader_materials/Avatar_Lady_Claymore_Mavuika_Mat_Leather.json",
+    "shader_materials/Eff_Mavuika_Hair1.json",
+    "shader_materials/Eff_Mavuika_VAT1.json",
+    "shader_materials/miHoYoDiffuse.json",
+    "shader_materials/SkillObj_Mavuika_Glass_Eff_Mat.json",
+    "shader_materials/SkillObj_Mavuika_Glass_Mat.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.897,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

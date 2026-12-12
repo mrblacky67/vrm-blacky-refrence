@@ -1,0 +1,398 @@
+{
+  "slug": "Wriothesley",
+  "name": "Wriothesley",
+  "collection": "genshin_anime",
+  "style": "anime_game_tall_male",
+  "body_archetype": "tall_male",
+  "weapon_class": "catalyst",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Wriothesley",
+  "fbx_file": "Wriothesley.fbx",
+  "fbx_size_bytes": 2545360,
+  "embed_textures": false,
+  "mesh_count": 10,
+  "triangle_count": 38920,
+  "vertex_count": 41526,
+  "bone_count": 138,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+LegBagS L A01",
+    "+LegBagS L A02",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "Bip001 Spine1",
+    "Bip001 Spine2",
+    "+AmiceS L A03",
+    "+HairB L A02",
+    "+HairB L B02",
+    "+BowknotF CF A01",
+    "+BowknotF CF A02",
+    "+BowknotF CF A03",
+    "+LegBagS R B01",
+    "+OvercoatB L A01",
+    "+OvercoatB L A02",
+    "+OvercoatB L A03",
+    "+OvercoatB L A04",
+    "+SleeveB L A01",
+    "+SleeveB L A02",
+    "+SleeveB L A03"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Male_Catalyst_Wriothesley_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Catalyst_Wriothesley_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Catalyst_Wriothesley_Mat_Gauntlet",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Diffuse.png",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Normalmap.png",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Diffuse.png.001",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Catalyst_Wriothesley_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 463
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 811012
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 386225
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 30373
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 394
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 281291
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 947387
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Ligntmap.png",
+      "role": "other",
+      "size_bytes": 295229
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Gauntlet_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 124212
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 900299
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 482768
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 30100
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Wriothesley_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 509
+    },
+    {
+      "file": "textures/Avatar_Male_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 137979
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Eff_Gradient_Repeat_01.png",
+      "role": "other",
+      "size_bytes": 1090
+    },
+    {
+      "file": "textures/Eff_WeaponsTotem_Dissolve_00.png",
+      "role": "other",
+      "size_bytes": 338
+    },
+    {
+      "file": "textures/Eff_WeaponsTotem_Grain_00.png",
+      "role": "other",
+      "size_bytes": 65449
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Male_Catalyst_Wriothesley_Mat_Body.json",
+    "shader_materials/Avatar_Male_Catalyst_Wriothesley_Mat_Face.json",
+    "shader_materials/Avatar_Male_Catalyst_Wriothesley_Mat_Gauntlet.json",
+    "shader_materials/Avatar_Male_Catalyst_Wriothesley_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.9,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

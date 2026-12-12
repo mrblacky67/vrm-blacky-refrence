@@ -1,0 +1,368 @@
+{
+  "slug": "Nilou",
+  "name": "Nilou",
+  "collection": "genshin_anime",
+  "style": "anime_game_medium_female_girl",
+  "body_archetype": "medium_female_girl",
+  "weapon_class": "sword",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Nilou",
+  "fbx_file": "Nilou.fbx",
+  "fbx_size_bytes": 1646544,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 26796,
+  "vertex_count": 20736,
+  "bone_count": 127,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+BowknotB CB A21",
+    "+BowknotB L A41",
+    "+BowknotB R A41",
+    "+LetB CB A21",
+    "+LetB CB A22",
+    "+LetB CB A23",
+    "+BowknotF CF A21",
+    "+BowknotS L A21",
+    "+BowknotS R A21",
+    "+PendantS R A61",
+    "+PendantS R A62",
+    "+PendantS R A63",
+    "+PendantS R A64",
+    "+PendantS R A65",
+    "+SkirtB L A21",
+    "+SkirtB L A22",
+    "+SkirtB L A23",
+    "+SkirtB L A24"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "Avatar_Girl_Sword_Nilou_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.9368,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Sword_Nilou_Mat_Dress",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Sword_Nilou_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Sword_Nilou_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6536,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Sword_Nilou_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Sword_Nilou_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "miHoYoDiffuse",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 124377
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 356919
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 187672
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 706
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Body_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 97045
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 115951
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 421779
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 269444
+    },
+    {
+      "file": "textures/Avatar_Girl_Sword_Nilou_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 562
+    },
+    {
+      "file": "textures/Avatar_Girl_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 104748
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 13027
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Default_Mat.json",
+    "shader_materials/Avatar_Girl_Sword_Nilou_Mat_Body.json",
+    "shader_materials/Avatar_Girl_Sword_Nilou_Mat_Dress.json",
+    "shader_materials/Avatar_Girl_Sword_Nilou_Mat_Face.json",
+    "shader_materials/Avatar_Girl_Sword_Nilou_Mat_Hair.json",
+    "shader_materials/Avatar_Girl_Sword_NilouCostumeFairy_Mat_Body.json",
+    "shader_materials/Avatar_Girl_Sword_NilouCostumeFairy_Mat_Dress.json",
+    "shader_materials/Avatar_Girl_Sword_NilouCostumeFairy_Mat_Face.json",
+    "shader_materials/Avatar_Girl_Sword_NilouCostumeFairy_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.7,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "slug": "Varesa",
+  "name": "Varesa",
+  "collection": "genshin_anime",
+  "style": "anime_game_medium_female_girl",
+  "body_archetype": "medium_female_girl",
+  "weapon_class": "catalyst",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Varesa",
+  "fbx_file": "Varesa.fbx",
+  "fbx_size_bytes": 2003360,
+  "embed_textures": false,
+  "mesh_count": 8,
+  "triangle_count": 32728,
+  "vertex_count": 26926,
+  "bone_count": 121,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+AmuletS L A02",
+    "+LetS L A01",
+    "+LetS L B01",
+    "+LetS L C01",
+    "+BunsB L A01",
+    "+BunsB R A01",
+    "+JigBunsB L B01",
+    "+JigBunsB R B01",
+    "+TailB L A01",
+    "+TailB L A02",
+    "+TailB L A03",
+    "+TailB L A04",
+    "+TailB L A05",
+    "+TailB L A06",
+    "+TailB L A07",
+    "+WaistBagF CF A01",
+    "+SkirtS L A02",
+    "+SkirtS L A05",
+    "+SkirtS L B04",
+    "+SkirtS L B06",
+    "+SkirtS L C01",
+    "+SkirtS R A02",
+    "+SkirtS R B01",
+    "+SkirtS R B04",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "+KneeF L A01",
+    "+ShakeThighB L B01"
+  ],
+  "shape_key_count": 52,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Mouth_Pouting",
+    "Mouth_Wavy",
+    "Mouth_Fury02",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid",
+    "Eye_Close",
+    "Eye_Pouting"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Girl_Catalyst_Varesa_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        0.9632,
+        0.9632,
+        0.9632,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5889,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Catalyst_Varesa_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Catalyst_Varesa_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        0.9632,
+        0.9632,
+        0.9632,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6436,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Girl_Catalyst_Varesa_Mat_Mask",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5889,
+      "textures": [
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Mask_Diffuse.png",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Mask_Diffuse.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Girl_Catalyst_Varesa_Tex_Mask_Diffuse.png.001",
+          "filepath": "Avatar_Girl_Catalyst_Varesa_Tex_Mask_Diffuse.png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Girl01_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 154672
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 783710
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 421303
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 278827
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 584
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 266385
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 763632
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 348709
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 556623
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 566
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Mask.png",
+      "role": "other",
+      "size_bytes": 66495
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Mask_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 102478
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_Mask_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 99722
+    },
+    {
+      "file": "textures/Avatar_Girl_Catalyst_Varesa_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 8253
+    },
+    {
+      "file": "textures/Avatar_Tex_Face01_Shadow.png",
+      "role": "diffuse",
+      "size_bytes": 93009
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Eff_Avatar_NyxState.png",
+      "role": "other",
+      "size_bytes": 325129
+    },
+    {
+      "file": "textures/Eff_Avatar_Varesa_NyxState_Ramp_NoStream.png",
+      "role": "shadow_ramp",
+      "size_bytes": 335
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Girl_Catalyst_Varesa_Mat_Body.json",
+    "shader_materials/Avatar_Girl_Catalyst_Varesa_Mat_Face.json",
+    "shader_materials/Avatar_Girl_Catalyst_Varesa_Mat_Hair.json",
+    "shader_materials/Avatar_Girl_Catalyst_Varesa_Mat_Mask.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.7,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "slug": "Nahida",
+  "name": "Nahida",
+  "collection": "genshin_anime",
+  "style": "anime_game_chibi_short_female",
+  "body_archetype": "chibi_short_female",
+  "weapon_class": "catalyst",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Nahida",
+  "fbx_file": "Nahida.fbx",
+  "fbx_size_bytes": 1733888,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 29711,
+  "vertex_count": 24349,
+  "bone_count": 102,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "+TrouserF L A11",
+    "Bip001 L Calf",
+    "+LetS L A01",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "+TrouserF R A11",
+    "Bip001 R Calf",
+    "+LetS R A01",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "Bip001 Spine1",
+    "+SkirtB CB C11",
+    "+SkirtB CB C12",
+    "+SkirtS L C21",
+    "+SkirtS L C22",
+    "+SkirtS L E21",
+    "+SkirtS R C21",
+    "+SkirtS R C22",
+    "+SkirtS R E21",
+    "Bip001 Spine2",
+    "+AmiceB CB C11",
+    "+AmiceB CB C12",
+    "+AmiceB CB C13",
+    "+AmiceB CB C14"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 6,
+  "materials": [
+    {
+      "name": "Avatar_Loli_Catalyst_Nahida_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Catalyst_Nahida_Mat_Dress1",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Catalyst_Nahida_Mat_Dress2",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png.002",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Catalyst_Nahida_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Catalyst_Nahida_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.8551,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "miHoYoDiffuse",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 87214
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 203397
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 372914
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 614
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Body_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 92937
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 133972
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 495050
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 201221
+    },
+    {
+      "file": "textures/Avatar_Loli_Catalyst_Nahida_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 540
+    },
+    {
+      "file": "textures/Avatar_Loli_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 95015
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 13027
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Loli_Catalyst_Nahida_Mat_Body.json",
+    "shader_materials/Avatar_Loli_Catalyst_Nahida_Mat_Dress1.json",
+    "shader_materials/Avatar_Loli_Catalyst_Nahida_Mat_Dress2.json",
+    "shader_materials/Avatar_Loli_Catalyst_Nahida_Mat_Face.json",
+    "shader_materials/Avatar_Loli_Catalyst_Nahida_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.3,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

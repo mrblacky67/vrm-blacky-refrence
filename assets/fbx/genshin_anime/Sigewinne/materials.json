@@ -1,0 +1,304 @@
+{
+  "slug": "Sigewinne",
+  "name": "Sigewinne",
+  "collection": "genshin_anime",
+  "style": "anime_game_chibi_short_female",
+  "body_archetype": "chibi_short_female",
+  "weapon_class": "bow",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Sigewinne",
+  "fbx_file": "Sigewinne.fbx",
+  "fbx_size_bytes": 1535808,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 25895,
+  "vertex_count": 19454,
+  "bone_count": 96,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+TailB CB E01",
+    "Bip001 Spine1",
+    "+HemS L D11",
+    "+HemS R D11",
+    "+HemS R D12",
+    "+WaistBagS R F11",
+    "+WaistBagS R F12",
+    "Bip001 Spine2",
+    "+BowknotF L D11",
+    "+BowknotF L D12",
+    "+BowknotF L D21",
+    "+BowknotF R D11",
+    "+BowknotF R D12",
+    "+BowknotF R D21",
+    "+VisionPelvisB CB B01",
+    "+BowknotS L E01",
+    "+BowknotS L F01",
+    "+BowknotS L F02"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 4,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Loli_Bow_Sigewinne_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6536,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Bow_Sigewinne_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Loli_Bow_Sigewinne_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Bow_Sigewinne_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Loli_Bow_Sigewinne_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Bow_Sigewinne_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Bow_Sigewinne_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Bow_Sigewinne_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Bow_Sigewinne_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Loli_Bow_Sigewinne_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Bow_Sigewinne_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Bow_Sigewinne_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Loli_Bow_Sigewinne_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Loli_Bow_Sigewinne_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Loli_Bow_Sigewinne_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Bow_Sigewinne_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Loli_Bow_Sigewinne_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Loli_Bow_Sigewinne_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Loli_Bow_Sigewinne_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 763829
+    },
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 354608
+    },
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 505380
+    },
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 620
+    },
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 282134
+    },
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 714409
+    },
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 243699
+    },
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 36011
+    },
+    {
+      "file": "textures/Avatar_Loli_Bow_Sigewinne_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 577
+    },
+    {
+      "file": "textures/Avatar_Loli_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 120709
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    }
+  ],
+  "shader_material_jsons": [],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.4,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

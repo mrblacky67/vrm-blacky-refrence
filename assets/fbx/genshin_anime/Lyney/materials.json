@@ -1,0 +1,355 @@
+{
+  "slug": "Lyney",
+  "name": "Lyney",
+  "collection": "genshin_anime",
+  "style": "anime_game_medium_male_boy",
+  "body_archetype": "medium_male_boy",
+  "weapon_class": "bow",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Lyney",
+  "fbx_file": "Lyney.fbx",
+  "fbx_size_bytes": 1728688,
+  "embed_textures": false,
+  "mesh_count": 7,
+  "triangle_count": 27752,
+  "vertex_count": 21823,
+  "bone_count": 106,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "+TrouserS L A01",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "+TrouserS R A01",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+HemB L H01",
+    "+HemB L H02",
+    "+HemB L H03",
+    "+HemB L I01",
+    "+HemB L I02",
+    "+HemB R H01",
+    "+HemB R H02",
+    "+HemB R H03",
+    "+HemB R I01",
+    "+HemB R I02",
+    "+VisionPelvisB CB D01",
+    "+BowknotB L B01",
+    "+BowknotB R B01",
+    "Bip001 Spine1",
+    "Bip001 Spine2",
+    "+AmiceB R F11"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "Avatar_Boy_Bow_Liney_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Boy_Bow_Liney_Mat_Dress",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png.002",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Boy_Bow_Liney_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Boy_Bow_Liney_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 652093
+    },
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 392209
+    },
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 124128
+    },
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 515
+    },
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 323887
+    },
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 917823
+    },
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 547474
+    },
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 133438
+    },
+    {
+      "file": "textures/Avatar_Boy_Bow_Liney_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 638
+    },
+    {
+      "file": "textures/Avatar_Boy_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 153518
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 13027
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Boy_Bow_Liney_Mat_Body.json",
+    "shader_materials/Avatar_Boy_Bow_Liney_Mat_Dress.json",
+    "shader_materials/Avatar_Boy_Bow_Liney_Mat_Face.json",
+    "shader_materials/Avatar_Boy_Bow_Liney_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.7,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

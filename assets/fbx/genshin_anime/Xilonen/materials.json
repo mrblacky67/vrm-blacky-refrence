@@ -1,0 +1,398 @@
+{
+  "slug": "Xilonen",
+  "name": "Xilonen",
+  "collection": "genshin_anime",
+  "style": "anime_game_tall_female_lady",
+  "body_archetype": "tall_female_lady",
+  "weapon_class": "sword",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Xilonen",
+  "fbx_file": "Xilonen.fbx",
+  "fbx_size_bytes": 2224048,
+  "embed_textures": false,
+  "mesh_count": 9,
+  "triangle_count": 35289,
+  "vertex_count": 30658,
+  "bone_count": 142,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "+BunsB L A01",
+    "+BunsB R A01",
+    "+BunsS L A01",
+    "+BunsS R A01",
+    "+TailB L A11",
+    "+TailB L A12",
+    "+TailB L A13",
+    "+TailB L A14",
+    "+TailB L A15",
+    "+TailB L A16",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "+KneeF L A01",
+    "+UpThighTwistS L A01",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "+WheelS L A01",
+    "+WheelS L A02",
+    "+WheelS L A03",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "+KneeF R A01",
+    "+UpThighTwistS R A01",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "+WheelS R A01",
+    "+WheelS R A02",
+    "+WheelS R A03"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 7,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Lady_Sword_Xilonen_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Lady_Sword_Xilonen_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Lady_Sword_Xilonen_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Sword_Xilonen_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Lady_Sword_Xilonen_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Sword_Xilonen_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Lady_Sword_Xilonen_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Lady_Sword_Xilonen_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Lady_Sword_Xilonen_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Lady_Sword_Xilonen_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Sword_Xilonen_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Lady_Sword_Xilonen_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Lady_Sword_Xilonen_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.8,
+      "textures": [
+        {
+          "image_name": "Avatar_Lady_Sword_Xilonen_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Lady_Sword_Xilonen_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Sword_Xilonen_Tex_Hair_Normalmap.png",
+          "filepath": "Avatar_Lady_Sword_Xilonen_Tex_Hair_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Gold_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Gold_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Lady_Sword_Xilonen_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Lady_Sword_Xilonen_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AvatarItem_Xilonen_NyxState_Cloak_Eff",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "AvatarItem_Xilonen_NyxState_Foot_Eff",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "AvatarItem_Xilonen_NyxState_Skate_Eff",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "AvatarItem_Xilonen_NyxState_Tex_Diffuse.png",
+          "filepath": "AvatarItem_Xilonen_NyxState_Tex_Diffuse.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "image_name": "AvatarItem_Xilonen_NyxState_Tex_Diffuse.png.001",
+          "filepath": "AvatarItem_Xilonen_NyxState_Tex_Diffuse.png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 1071935
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 611303
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 337096
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 623
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 282368
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 1008903
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 424647
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Hair_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 619297
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 504
+    },
+    {
+      "file": "textures/Avatar_Lady_Sword_Xilonen_Tex_Mask.png",
+      "role": "other",
+      "size_bytes": 50182
+    },
+    {
+      "file": "textures/Avatar_Tex_Face01_Shadow.png",
+      "role": "diffuse",
+      "size_bytes": 15731
+    },
+    {
+      "file": "textures/Avatar_Tex_Gold_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 140
+    },
+    {
+      "file": "textures/AvatarItem_Xilonen_NyxState_Skate_Tex_Mask.png",
+      "role": "other",
+      "size_bytes": 41244
+    },
+    {
+      "file": "textures/AvatarItem_Xilonen_NyxState_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 207699
+    },
+    {
+      "file": "textures/Eff_Avatar_Xilonen_04.png",
+      "role": "other",
+      "size_bytes": 196
+    },
+    {
+      "file": "textures/Eff_Avatar_Xilonen_06.png",
+      "role": "other",
+      "size_bytes": 5111
+    },
+    {
+      "file": "textures/Eff_Avatar_Xilonen_07.png",
+      "role": "other",
+      "size_bytes": 217
+    },
+    {
+      "file": "textures/Eff_Avatar_Xilonen_08_WhiteBox.png",
+      "role": "other",
+      "size_bytes": 78155
+    },
+    {
+      "file": "textures/Eff_Avatar_Xilonen_Nyx_Ramp_NoStream.png",
+      "role": "shadow_ramp",
+      "size_bytes": 407
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Default_Mat.json",
+    "shader_materials/Avatar_Lady_Sword_Xilonen_Mat_Body.json",
+    "shader_materials/Avatar_Lady_Sword_Xilonen_Mat_Face.json",
+    "shader_materials/Avatar_Lady_Sword_Xilonen_Mat_Hair.json",
+    "shader_materials/AvatarItem_Xilonen_NyxState_Cloak_Eff.json",
+    "shader_materials/AvatarItem_Xilonen_NyxState_Foot_Eff.json",
+    "shader_materials/AvatarItem_Xilonen_NyxState_Skate_Eff.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 1.865,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

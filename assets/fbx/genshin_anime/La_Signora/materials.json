@@ -1,0 +1,300 @@
+{
+  "slug": "La_Signora",
+  "name": "La Signora",
+  "collection": "genshin_anime",
+  "style": "anime_game_anime_humanoid",
+  "body_archetype": "anime_humanoid",
+  "weapon_class": "",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/La%20Signora",
+  "fbx_file": "La_Signora.fbx",
+  "fbx_size_bytes": 1409296,
+  "embed_textures": false,
+  "mesh_count": 6,
+  "triangle_count": 22240,
+  "vertex_count": 19665,
+  "bone_count": 126,
+  "bone_names_sample": [
+    "Bip001",
+    "+FloatS R A01",
+    "+PelvisTwist CF A01",
+    "+SkirtB CB B01",
+    "+SkirtB CB B02",
+    "+SkirtB CB B03",
+    "+SkirtB CB B04",
+    "+SkirtB CB B05",
+    "+SkirtF CF B01",
+    "+SkirtF CF B02",
+    "+SkirtF CF B03",
+    "+SkirtF CF C01",
+    "+SkirtF CF C02",
+    "+SkirtF CF C03",
+    "+SkirtS L B01",
+    "+SkirtS L B02",
+    "+SkirtS L B03",
+    "+SkirtS L B04",
+    "+SkirtS R B01",
+    "+SkirtS R B02",
+    "+SkirtS R B03",
+    "+SkirtS R B04",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "miHoYoDiffuse",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Monster_LaSignora_01_Body_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.7764,
+      "textures": [
+        {
+          "image_name": "Monster_LaSignora_01_Body_Tex_Diffuse.png",
+          "filepath": "Monster_LaSignora_01_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_LaSignora_01_Body_Tex_Diffuse.png.001",
+          "filepath": "Monster_LaSignora_01_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster_LaSignora_01_Dress_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.3292,
+      "textures": [
+        {
+          "image_name": "Monster_LaSignora_01_Body_Tex_Diffuse.png",
+          "filepath": "Monster_LaSignora_01_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_LaSignora_01_Body_Tex_Diffuse.png.002",
+          "filepath": "Monster_LaSignora_01_Body_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster_LaSignora_01_Face_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Monster_LaSignora_01_Face_Tex_Diffuse.png",
+          "filepath": "Monster_LaSignora_01_Face_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_LaSignora_01_Face_Tex_Diffuse.png.001",
+          "filepath": "Monster_LaSignora_01_Face_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monster_LaSignora_01_Hair_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Monster_LaSignora_01_Hair_Tex_Diffuse.png",
+          "filepath": "Monster_LaSignora_01_Hair_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Monster_LaSignora_01_Hair_Tex_Diffuse.png.001",
+          "filepath": "Monster_LaSignora_01_Hair_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Lady_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 105314
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Enviro_MilkyWay_Noise.png",
+      "role": "other",
+      "size_bytes": 169999
+    },
+    {
+      "file": "textures/Monster_LaSignora_01_Body_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 777234
+    },
+    {
+      "file": "textures/Monster_LaSignora_01_Body_Tex_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 267423
+    },
+    {
+      "file": "textures/Monster_LaSignora_01_Face_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 109239
+    },
+    {
+      "file": "textures/Monster_LaSignora_01_Hair_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 258881
+    },
+    {
+      "file": "textures/Monster_LaSignora_01_Hair_Tex_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 81445
+    },
+    {
+      "file": "textures/Monster_LaSignora_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 427
+    },
+    {
+      "file": "textures/Monster_LaSignora_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 352
+    }
+  ],
+  "shader_material_jsons": [],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 2.3,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "slug": "Neuvillette",
+  "name": "Neuvillette",
+  "collection": "genshin_anime",
+  "style": "anime_game_tall_male",
+  "body_archetype": "tall_male",
+  "weapon_class": "catalyst",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Neuvillette",
+  "fbx_file": "Neuvillette.fbx",
+  "fbx_size_bytes": 2154496,
+  "embed_textures": false,
+  "mesh_count": 7,
+  "triangle_count": 32861,
+  "vertex_count": 28268,
+  "bone_count": 147,
+  "bone_names_sample": [
+    "Bip001",
+    "+PelvisTwist CF A01",
+    "Bip001 Pelvis",
+    "Bip001 L Thigh",
+    "Bip001 L Calf",
+    "Bip001 L Foot",
+    "Bip001 L Toe0",
+    "Bip001 R Thigh",
+    "Bip001 R Calf",
+    "Bip001 R Foot",
+    "Bip001 R Toe0",
+    "Bip001 Spine",
+    "+SkirtB L A01",
+    "+SkirtB L A02",
+    "+SkirtB L B01",
+    "+SkirtB L B02",
+    "+SkirtB L B03",
+    "+SkirtB L B04",
+    "+SkirtB L B05",
+    "+SkirtB L C01",
+    "+SkirtB L C02",
+    "+SkirtB L C03",
+    "+SkirtB L C04",
+    "+SkirtB L D01",
+    "+SkirtB L D02",
+    "+SkirtB L D03",
+    "+SkirtB L D04",
+    "+SkirtB L D05",
+    "+SkirtB L D06",
+    "+SkirtB L D07"
+  ],
+  "shape_key_count": 47,
+  "shape_keys": [
+    "Brow_Default",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Brow_Squeeze_L",
+    "Brow_Squeeze_R",
+    "Mouth_Default",
+    "Mouth_A01",
+    "Mouth_Open01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Fury01",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Neko01",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Line02",
+    "Mouth_BigTongue01",
+    "Eye_Default",
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_WinkC_L",
+    "Eye_WinkC_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Eye_WUp",
+    "Eye_WDown",
+    "Eye_Lowereyelid"
+  ],
+  "material_count": 8,
+  "materials": [
+    {
+      "name": "Avatar_Default_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "Avatar_Male_Catalyst_Neuvillette_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6594,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Normalmap.png",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Normalmap.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Tex_Specular_Ramp.png",
+          "filepath": "Avatar_Tex_Specular_Ramp.png",
+          "size": [
+            256,
+            2
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png.001",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Catalyst_Neuvillette_Mat_Dress",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png.002",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Catalyst_Neuvillette_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Face_Diffuse.png",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Face_Diffuse.png.001",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Avatar_Male_Catalyst_Neuvillette_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": [
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Hair_Diffuse.png",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "Avatar_Male_Catalyst_Neuvillette_Tex_Hair_Diffuse.png.001",
+          "filepath": "Avatar_Male_Catalyst_Neuvillette_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SkillObj_Neuvillette_Wing_Dress_Mat",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": [
+        {
+          "image_name": "SkillObj_Neuvillette_Wing_Tex_Diffuse.png",
+          "filepath": "SkillObj_Neuvillette_Wing_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "SkillObj_Neuvillette_Wing_Tex_Diffuse.png.001",
+          "filepath": "SkillObj_Neuvillette_Wing_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SkillObj_Neuvillette_Wing_Eff_Mat",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "SkillObj_Neuvillette_Wing_Hair_Mat",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": [
+        {
+          "image_name": "SkillObj_Neuvillette_Wing_Tex_Diffuse.png",
+          "filepath": "SkillObj_Neuvillette_Wing_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "SkillObj_Neuvillette_Wing_Tex_Diffuse.png.002",
+          "filepath": "SkillObj_Neuvillette_Wing_Tex_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 913562
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 433321
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Body_Normalmap.png",
+      "role": "normalmap",
+      "size_bytes": 31386
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 463
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 289668
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 648339
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 498291
+    },
+    {
+      "file": "textures/Avatar_Male_Catalyst_Neuvillette_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 535
+    },
+    {
+      "file": "textures/Avatar_Male_Tex_FaceLightmap.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 137979
+    },
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Avatar_Tex_Specular_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 125
+    },
+    {
+      "file": "textures/Eff_Mask_83_NoMipmap.png",
+      "role": "other",
+      "size_bytes": 4980
+    },
+    {
+      "file": "textures/Eff_Noise_08.png",
+      "role": "other",
+      "size_bytes": 826190
+    },
+    {
+      "file": "textures/Eff_Noise_13_RGB.png",
+      "role": "other",
+      "size_bytes": 101082
+    },
+    {
+      "file": "textures/Eff_Noise_14_2.png",
+      "role": "other",
+      "size_bytes": 76018
+    },
+    {
+      "file": "textures/Eff_Sc_StarSky02.png",
+      "role": "other",
+      "size_bytes": 1946520
+    },
+    {
+      "file": "textures/Eff_Universe_Leon_01.png",
+      "role": "other",
+      "size_bytes": 542977
+    },
+    {
+      "file": "textures/SkillObj_Neuvillette_Wing_Tex_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 323411
+    },
+    {
+      "file": "textures/SkillObj_Neuvillette_Wing_Tex_Mask.png",
+      "role": "other",
+      "size_bytes": 180260
+    }
+  ],
+  "shader_material_jsons": [
+    "shader_materials/Avatar_Male_Catalyst_Neuvillette_Mat_Body.json",
+    "shader_materials/Avatar_Male_Catalyst_Neuvillette_Mat_Dress.json",
+    "shader_materials/Avatar_Male_Catalyst_Neuvillette_Mat_Face.json",
+    "shader_materials/Avatar_Male_Catalyst_Neuvillette_Mat_Hair.json"
+  ],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 3.5,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "slug": "Paimon",
+  "name": "Paimon",
+  "collection": "genshin_anime",
+  "style": "anime_game_anime_humanoid",
+  "body_archetype": "anime_humanoid",
+  "weapon_class": "",
+  "license": "Reference Study Asset (Genshin Impact / HoYoverse non-commercial fan/study reference via zeroruka/GI-Assets)",
+  "source": "https://github.com/zeroruka/GI-Assets/tree/main/Models/Characters/Paimon",
+  "fbx_file": "Paimon.fbx",
+  "fbx_size_bytes": 946080,
+  "embed_textures": false,
+  "mesh_count": 4,
+  "triangle_count": 12844,
+  "vertex_count": 10661,
+  "bone_count": 57,
+  "bone_names_sample": [
+    "Cs_NPC_Kanban_Paimon",
+    "Bip001",
+    "Bip001 Pelvis",
+    "Bip001 Spine",
+    "Bip001 Spine1",
+    "Bip001 Neck",
+    "Bip001 Head",
+    "Bip001 HeadNub",
+    "+EyeBone R A01",
+    "+EyeBone L A01",
+    "+HairS R A01",
+    "+HairS L A01",
+    "+EarB CF AF01",
+    "Bip001 L Clavicle",
+    "Bip001 L UpperArm",
+    "Bip001 L Forearm",
+    "Bip001 L Hand",
+    "Bip001 L Finger0",
+    "Bip001 L Finger01",
+    "Bip001 L Finger1",
+    "Bip001 L Finger11",
+    "Bip001 L Finger2",
+    "Bip001 L Finger21",
+    "Bip001 L Finger3",
+    "Bip001 L Finger31",
+    "Bip001 L Finger4",
+    "Bip001 L Finger41",
+    "Bip001 R Clavicle",
+    "Bip001 R UpperArm",
+    "Bip001 R Forearm"
+  ],
+  "shape_key_count": 49,
+  "shape_keys": [
+    "Eye_WinkA_L",
+    "Eye_WinkA_R",
+    "Eye_WinkB_L",
+    "Eye_WinkB_R",
+    "Eye_Ha",
+    "Eye_Jito",
+    "Eye_Wail",
+    "Eye_Hostility",
+    "Eye_Tired",
+    "Brow_Serious_L",
+    "Brow_Serious_R",
+    "Brow_Trouble_L",
+    "Brow_Trouble_R",
+    "Brow_Smily_L",
+    "Brow_Smily_R",
+    "Brow_Angry_L",
+    "Brow_Angry_R",
+    "Brow_Shy_L",
+    "Brow_Shy_R",
+    "Brow_Up_L",
+    "Brow_Up_R",
+    "Brow_Down_L",
+    "Brow_Down_R",
+    "Mouth_A01",
+    "Mouth_I01",
+    "Mouth_U01",
+    "Mouth_E01",
+    "Mouth_O01",
+    "Mouth_N01",
+    "Mouth_Smile01",
+    "Mouth_Smile02",
+    "Mouth_Smile03",
+    "Mouth_Smile04",
+    "Mouth_Smile05",
+    "Mouth_Smile06",
+    "Mouth_Neko01",
+    "Mouth_Neko02",
+    "Mouth_Delta01",
+    "Mouth_Delta02",
+    "Mouth_Angry01",
+    "Mouth_Angry02",
+    "Mouth_Angry03",
+    "Mouth_Angry04",
+    "Mouth_Doya01",
+    "Mouth_Doya02",
+    "Mouth_Pero01",
+    "Mouth_Pero02",
+    "Mouth_Line01",
+    "Mouth_Square01"
+  ],
+  "material_count": 5,
+  "materials": [
+    {
+      "name": "miHoYoDiffuse",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": []
+    },
+    {
+      "name": "NPC_Kanban_Paimon_Mat_Body",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "NPC_Kanban_Paimon_Tex_Body_Diffuse.png",
+          "filepath": "NPC_Kanban_Paimon_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "NPC_Kanban_Paimon_Tex_Body_Diffuse.png.001",
+          "filepath": "NPC_Kanban_Paimon_Tex_Body_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NPC_Kanban_Paimon_Mat_Cloak",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.5528,
+      "textures": [
+        {
+          "image_name": "NPC_Kanban_Paimon_Tex_Cloak_Diffuse.png",
+          "filepath": "NPC_Kanban_Paimon_Tex_Cloak_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "NPC_Kanban_Paimon_Tex_Cloak_Diffuse.png.001",
+          "filepath": "NPC_Kanban_Paimon_Tex_Cloak_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NPC_Kanban_Paimon_Mat_Face",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.6838,
+      "textures": [
+        {
+          "image_name": "NPC_Kanban_Paimon_Tex_Face_Diffuse.png",
+          "filepath": "NPC_Kanban_Paimon_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "NPC_Kanban_Paimon_Tex_Face_Diffuse.png.001",
+          "filepath": "NPC_Kanban_Paimon_Tex_Face_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NPC_Kanban_Paimon_Mat_Hair",
+      "use_nodes": true,
+      "base_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.8268,
+      "textures": [
+        {
+          "image_name": "NPC_Kanban_Paimon_Tex_Hair_Diffuse.png",
+          "filepath": "NPC_Kanban_Paimon_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "NPC_Kanban_Paimon_Tex_Hair_Diffuse.png.001",
+          "filepath": "NPC_Kanban_Paimon_Tex_Hair_Diffuse.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/Avatar_Tex_Face_Shadow.png",
+      "role": "face_sdf_lightmap",
+      "size_bytes": 14136
+    },
+    {
+      "file": "textures/Avatar_Tex_MetalMap.png",
+      "role": "metalmap",
+      "size_bytes": 14599
+    },
+    {
+      "file": "textures/Eff_SmokeNoise_01.png",
+      "role": "other",
+      "size_bytes": 129675
+    },
+    {
+      "file": "textures/Enviro_MilkyWay_Noise.png",
+      "role": "other",
+      "size_bytes": 169999
+    },
+    {
+      "file": "textures/Enviro_Stars_Big_2Channel.png",
+      "role": "other",
+      "size_bytes": 61116
+    },
+    {
+      "file": "textures/Enviro_Stars_Color_Palette_HighSaturation.png",
+      "role": "other",
+      "size_bytes": 313
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Body_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 401489
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Body_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 326304
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Body_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 562
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Cloak_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 660527
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Cloak_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 60827
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Face_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 299601
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Face_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 95477
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Hair_Diffuse.png",
+      "role": "diffuse",
+      "size_bytes": 200063
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Hair_Lightmap.png",
+      "role": "lightmap",
+      "size_bytes": 139778
+    },
+    {
+      "file": "textures/NPC_Kanban_Paimon_Tex_Hair_Shadow_Ramp.png",
+      "role": "shadow_ramp",
+      "size_bytes": 312
+    }
+  ],
+  "shader_material_jsons": [],
+  "vrm_spec": {
+    "vrm_version": "FBX-Anime",
+    "estimated_height_m": 0.9,
+    "shaders": [
+      "Genshin-NPR-Toon (Diffuse+Lightmap+SDF+Ramp)"
+    ]
+  }
+}
