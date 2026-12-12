@@ -1,0 +1,349 @@
+{
+  "slug": "Rossi",
+  "name": "Rossi (Anime MMD PMX + Converted Rigged FBX by 茶叶味香皂)",
+  "collection": "vrchat_mmd_anime",
+  "style": "anime_mmd_mira_reference",
+  "license": "Personal / Study Reference (Rossi by 茶叶味香皂 — Mira Sela Face/Hair/Weight Benchmark)",
+  "source": "Local study reference (Standar Model Mira)",
+  "fbx_file": "Rossi.fbx",
+  "pmx_file": "Rossi.pmx",
+  "pmx_import_stats": {
+    "model_name": "Wulfa",
+    "model_name_en": "New MMD Model",
+    "verts": 70533,
+    "tris": 81532,
+    "bones": 498,
+    "materials": 15
+  },
+  "triangle_count": 81532,
+  "vertex_count": 70533,
+  "bone_count": 441,
+  "shape_key_count": 0,
+  "material_count": 15,
+  "materials": [
+    {
+      "name": "Cloth1",
+      "use_nodes": true
+    },
+    {
+      "name": "Cloth2",
+      "use_nodes": true
+    },
+    {
+      "name": "Cloth3",
+      "use_nodes": true
+    },
+    {
+      "name": "发1",
+      "use_nodes": true
+    },
+    {
+      "name": "发Alpha",
+      "use_nodes": true
+    },
+    {
+      "name": "发影",
+      "use_nodes": true
+    },
+    {
+      "name": "口内",
+      "use_nodes": true
+    },
+    {
+      "name": "目",
+      "use_nodes": true
+    },
+    {
+      "name": "目HL",
+      "use_nodes": true
+    },
+    {
+      "name": "目影",
+      "use_nodes": true
+    },
+    {
+      "name": "目白",
+      "use_nodes": true
+    },
+    {
+      "name": "睫眉",
+      "use_nodes": true
+    },
+    {
+      "name": "肌",
+      "use_nodes": true
+    },
+    {
+      "name": "表情",
+      "use_nodes": true
+    },
+    {
+      "name": "面",
+      "use_nodes": true
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/T_actor_common_female_emotion_atlas_01_D.png",
+      "role": "diffuse",
+      "size_bytes": 130231
+    },
+    {
+      "file": "textures/T_actor_wulfa_body_01_D.png",
+      "role": "diffuse",
+      "size_bytes": 217295
+    },
+    {
+      "file": "textures/T_actor_wulfa_cloth_01_D.png",
+      "role": "diffuse",
+      "size_bytes": 1104906
+    },
+    {
+      "file": "textures/T_actor_wulfa_cloth_02_D.png",
+      "role": "diffuse",
+      "size_bytes": 1726506
+    },
+    {
+      "file": "textures/T_actor_wulfa_face_01_D.png",
+      "role": "diffuse",
+      "size_bytes": 429678
+    },
+    {
+      "file": "textures/T_actor_wulfa_hair_01_D.png",
+      "role": "diffuse",
+      "size_bytes": 1340712
+    },
+    {
+      "file": "textures/T_actor_wulfa_hair_02_D.png",
+      "role": "diffuse",
+      "size_bytes": 1511223
+    },
+    {
+      "file": "textures/T_actor_wulfa_iris_00_D.png",
+      "role": "diffuse",
+      "size_bytes": 230702
+    },
+    {
+      "file": "other_tex/T_actor_common_body_01_RD.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 228
+    },
+    {
+      "file": "other_tex/T_actor_common_cloth_03_RD.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 151
+    },
+    {
+      "file": "other_tex/T_actor_common_cloth_04_RD.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 322
+    },
+    {
+      "file": "other_tex/T_actor_common_cloth_04_RS.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 8429
+    },
+    {
+      "file": "other_tex/T_actor_common_cloth_lut_01_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 42959
+    },
+    {
+      "file": "other_tex/T_actor_common_eyeshadow_01_M.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 431
+    },
+    {
+      "file": "other_tex/T_actor_common_face_01_hl_M.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 2380
+    },
+    {
+      "file": "other_tex/T_actor_common_face_01_RD.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 228
+    },
+    {
+      "file": "other_tex/T_actor_common_female_emotion_atlas_01_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 130231
+    },
+    {
+      "file": "other_tex/T_actor_common_female_face_01_cm_M.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 53424
+    },
+    {
+      "file": "other_tex/T_actor_common_female_face_01_SDF.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 274282
+    },
+    {
+      "file": "other_tex/T_actor_common_female_face_01_ST.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 7579
+    },
+    {
+      "file": "other_tex/T_actor_common_femaleskincolor01_lut_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 38274
+    },
+    {
+      "file": "other_tex/T_actor_common_femaleskincolor03_lut_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 39343
+    },
+    {
+      "file": "other_tex/T_actor_common_hair_01_RD.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 184
+    },
+    {
+      "file": "other_tex/T_actor_common_hair_08_RS.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 9628
+    },
+    {
+      "file": "other_tex/T_actor_common_hairline_03_M.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 2549
+    },
+    {
+      "file": "other_tex/T_actor_common_hairshadow_01_M.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 428
+    },
+    {
+      "file": "other_tex/T_actor_common_hairst_01_ST.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 24149
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_body_01_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 450274
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_body_01_N.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 442228
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_01_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1104906
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_01_N.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 2059080
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_01_P.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1776990
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_01_ST.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 5140
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_02_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1726506
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_02_E.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 21155
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_02_N.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1968236
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_02_P.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 2396547
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_cloth_03_RS.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 11337
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_face_01_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 429678
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_hair_01_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1340712
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_hair_01_HN.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 2004721
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_hair_01_P.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1001265
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_hair_01_RS.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 5599
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_hair_01_ST.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 46452
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_hair_02_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1511223
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_hair_02_N.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1219689
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_hair_02_P.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 1412787
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_iris_00_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 230702
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_iris_01_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 264639
+    },
+    {
+      "file": "other_tex/T_actor_wulfa_matcap_01_D.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 41531
+    },
+    {
+      "file": "other_tex/T_pipe_water_noise_01.png",
+      "role": "npr_sdf_normal_lut",
+      "size_bytes": 57755
+    }
+  ],
+  "vrm_spec": {
+    "vrm_version": "MMD-PMX + FBX",
+    "estimated_height_m": 1.589,
+    "shaders": [
+      "Anime NPR (Face SDF + Eye Layers + LUT + Matcap)"
+    ]
+  }
+}

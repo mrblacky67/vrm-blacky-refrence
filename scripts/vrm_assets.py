@@ -506,13 +506,14 @@ def cmd_index_local(
                             prev_rel = str(cand_prev)
                         break
 
-                info["triangle_count"] = info["triangle_count"] or mat_manifest.get("triangle_count")
-                info["vertex_count"] = info["vertex_count"] or mat_manifest.get("vertex_count")
-                info["material_count"] = info["material_count"] or mat_manifest.get("material_count")
-                info["humanoid_bone_count"] = info["humanoid_bone_count"] or vspec.get("humanoid_bone_count") or mat_manifest.get("bone_count")
-                info["expression_count"] = info["expression_count"] if info["expression_count"] is not None else (vspec.get("expression_count") if vspec.get("expression_count") is not None else mat_manifest.get("shape_key_count"))
+                fbx_sub = (mat_manifest.get("fbx_audits") or {}).get(fpath.name) or {}
+                info["triangle_count"] = info["triangle_count"] or fbx_sub.get("triangle_count") or mat_manifest.get("triangle_count")
+                info["vertex_count"] = info["vertex_count"] or fbx_sub.get("vertex_count") or mat_manifest.get("vertex_count")
+                info["material_count"] = info["material_count"] or fbx_sub.get("material_count") or mat_manifest.get("material_count")
+                info["humanoid_bone_count"] = info["humanoid_bone_count"] or fbx_sub.get("bone_count") or vspec.get("humanoid_bone_count") or mat_manifest.get("bone_count")
+                info["expression_count"] = info["expression_count"] if info["expression_count"] is not None else (fbx_sub.get("shape_key_count") if fbx_sub.get("shape_key_count") is not None else (vspec.get("expression_count") if vspec.get("expression_count") is not None else mat_manifest.get("shape_key_count")))
                 info["spring_bone_chains"] = info["spring_bone_chains"] if info["spring_bone_chains"] is not None else vspec.get("spring_bone_chains")
-                info["estimated_height_m"] = info["estimated_height_m"] or vspec.get("estimated_height_m")
+                info["estimated_height_m"] = info["estimated_height_m"] or fbx_sub.get("estimated_height_m") or vspec.get("estimated_height_m")
                 info["vrm_version"] = info["vrm_version"] or vspec.get("vrm_version")
                 if not info["shaders"] and vspec.get("shaders"):
                     info["shaders"] = vspec["shaders"]

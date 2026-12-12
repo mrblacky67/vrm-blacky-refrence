@@ -1,0 +1,939 @@
+{
+  "slug": "Pochi",
+  "name": "Pochi v1.2.0 (VRChat / Booth Anime Avatar by Pochi by KT)",
+  "collection": "vrchat_mmd_anime",
+  "style": "anime_vrchat_booth_reference",
+  "license": "Personal / Study Reference (Pochi by KT — Booth #6283622, free VRChat/VRM avatar)",
+  "source": "https://pochibykt.booth.pm/items/6283622",
+  "fbx_file": "Pochi.fbx",
+  "all_fbx_files": [
+    "DoressForm.fbx",
+    "Hair01.fbx",
+    "Hair02.fbx",
+    "Hair03.fbx",
+    "Pochi.fbx",
+    "Pochi_Dress.fbx",
+    "Pochi_Sotai.fbx",
+    "Pochi_Sotai_A.fbx",
+    "Pochi_VRM.fbx"
+  ],
+  "fbx_audits": {
+    "DoressForm.fbx": {
+      "mesh_count": 1,
+      "triangle_count": 8576,
+      "vertex_count": 4336,
+      "bone_count": 1,
+      "shape_key_count": 14,
+      "shape_keys": [
+        "Big",
+        "Small",
+        "Wide01",
+        "Wide02",
+        "shoulder width01",
+        "shoulder width02",
+        "Bust Size",
+        "Chest Size",
+        "Waist narrow",
+        "Waist Wide",
+        "Hip Narrow",
+        "Hip Wide",
+        "Hip Size",
+        "Pochi"
+      ],
+      "material_count": 1,
+      "materials": [
+        {
+          "name": "DressForm",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 1.371
+    },
+    "Hair01.fbx": {
+      "mesh_count": 1,
+      "triangle_count": 17497,
+      "vertex_count": 11525,
+      "bone_count": 105,
+      "shape_key_count": 8,
+      "shape_keys": [
+        "Side01OFF",
+        "Side02OFF",
+        "RibbonOFF",
+        "MituamiOFF",
+        "===帽子用＝＝＝",
+        "Front",
+        "SideL",
+        "SideR"
+      ],
+      "material_count": 1,
+      "materials": [
+        {
+          "name": "Hair",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 0.244
+    },
+    "Hair02.fbx": {
+      "mesh_count": 1,
+      "triangle_count": 16964,
+      "vertex_count": 9372,
+      "bone_count": 4,
+      "shape_key_count": 6,
+      "shape_keys": [
+        "＝＝＝帽子用＝＝＝",
+        "TopOFF",
+        "Front",
+        "SideL",
+        "SideR",
+        "Small"
+      ],
+      "material_count": 1,
+      "materials": [
+        {
+          "name": "Hair",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 0.216
+    },
+    "Hair03.fbx": {
+      "mesh_count": 1,
+      "triangle_count": 11071,
+      "vertex_count": 6575,
+      "bone_count": 116,
+      "shape_key_count": 5,
+      "shape_keys": [
+        "===帽子用===",
+        "Front",
+        "SideL",
+        "SideR",
+        "Small"
+      ],
+      "material_count": 1,
+      "materials": [
+        {
+          "name": "Hair",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 0.713
+    },
+    "Pochi.fbx": {
+      "mesh_count": 11,
+      "triangle_count": 69925,
+      "vertex_count": 39254,
+      "bone_count": 237,
+      "shape_key_count": 477,
+      "shape_keys": [
+        "＝＝＝＝ONOFF＝＝＝＝",
+        "Neck",
+        "NeckOFF",
+        "HeadHairOFF",
+        "HeadOFF",
+        "HeadSmall",
+        "EarOFF",
+        "TeekON",
+        "===ほくろ===",
+        "UnderEye1_L",
+        "UnderEye1_R",
+        "UnderEye2_L",
+        "UnderEye2_R",
+        "UnderMouth_L",
+        "UnderMouth_R",
+        "＝＝＝＝リップシンク＝＝＝＝",
+        "lip_sil",
+        "lip_pp",
+        "lip_aa",
+        "lip_oh",
+        "lip_ou",
+        "lip_ih",
+        "lip_th",
+        "lip_nn",
+        "lip_dd",
+        "lip_kk",
+        "lip_ff",
+        "lip_e",
+        "lip_ch",
+        "lip_rr",
+        "lip_ss",
+        "＝＝＝＝まばたき＝＝＝＝",
+        "blink",
+        "look_up",
+        "look_down",
+        "＝＝目＝＝",
+        "eye_big",
+        "eye_small",
+        "eye_thick",
+        "eye_thin",
+        "eye_long",
+        "eye_short",
+        "eye_upper",
+        "eye_lower",
+        "eye_rotation_L",
+        "eye_rotation_R",
+        "eye_up",
+        "eye_down",
+        "eye1_Left",
+        "eye1_Right",
+        "eye_blink",
+        "eye_blink_L",
+        "eye_blink_R",
+        "eye_wink",
+        "eye_wink_L",
+        "eye_wink_R",
+        "eye_open",
+        "eye_open_L",
+        "eye_open_R",
+        "eye_LowerUp"
+      ],
+      "material_count": 6,
+      "materials": [
+        {
+          "name": "Body",
+          "use_nodes": true
+        },
+        {
+          "name": "Cloth",
+          "use_nodes": true
+        },
+        {
+          "name": "Hair",
+          "use_nodes": true
+        },
+        {
+          "name": "Phone",
+          "use_nodes": true
+        },
+        {
+          "name": "Shoes",
+          "use_nodes": true
+        },
+        {
+          "name": "Skin",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 1.555
+    },
+    "Pochi_Dress.fbx": {
+      "mesh_count": 7,
+      "triangle_count": 26882,
+      "vertex_count": 14039,
+      "bone_count": 127,
+      "shape_key_count": 2,
+      "shape_keys": [
+        "SleeveShort",
+        "HeelOFF"
+      ],
+      "material_count": 2,
+      "materials": [
+        {
+          "name": "Cloth",
+          "use_nodes": true
+        },
+        {
+          "name": "Shoes",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 1.32
+    },
+    "Pochi_Sotai.fbx": {
+      "mesh_count": 5,
+      "triangle_count": 26910,
+      "vertex_count": 14462,
+      "bone_count": 51,
+      "shape_key_count": 467,
+      "shape_keys": [
+        "＝＝＝＝ONOFF＝＝＝＝",
+        "Neck",
+        "NeckOFF",
+        "HeadHairOFF",
+        "HeadOFF",
+        "HeadSmall",
+        "EarOFF",
+        "TeekON",
+        "===ほくろ===",
+        "UnderEye1_L",
+        "UnderEye1_R",
+        "UnderEye2_L",
+        "UnderEye2_R",
+        "UnderMouth_L",
+        "UnderMouth_R",
+        "＝＝＝＝リップシンク＝＝＝＝",
+        "lip_sil",
+        "lip_pp",
+        "lip_aa",
+        "lip_oh",
+        "lip_ou",
+        "lip_ih",
+        "lip_th",
+        "lip_nn",
+        "lip_dd",
+        "lip_kk",
+        "lip_ff",
+        "lip_e",
+        "lip_ch",
+        "lip_rr",
+        "lip_ss",
+        "＝＝＝＝まばたき＝＝＝＝",
+        "blink",
+        "look_up",
+        "look_down",
+        "＝＝目＝＝",
+        "eye_big",
+        "eye_small",
+        "eye_thick",
+        "eye_thin",
+        "eye_long",
+        "eye_short",
+        "eye_upper",
+        "eye_lower",
+        "eye_rotation_L",
+        "eye_rotation_R",
+        "eye_up",
+        "eye_down",
+        "eye1_Left",
+        "eye1_Right",
+        "eye_blink",
+        "eye_blink_L",
+        "eye_blink_R",
+        "eye_wink",
+        "eye_wink_L",
+        "eye_wink_R",
+        "eye_open",
+        "eye_open_L",
+        "eye_open_R",
+        "eye_LowerUp"
+      ],
+      "material_count": 4,
+      "materials": [
+        {
+          "name": "Body",
+          "use_nodes": true
+        },
+        {
+          "name": "Phone",
+          "use_nodes": true
+        },
+        {
+          "name": "Skin",
+          "use_nodes": true
+        },
+        {
+          "name": "Under",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 1.478
+    },
+    "Pochi_Sotai_A.fbx": {
+      "mesh_count": 5,
+      "triangle_count": 26910,
+      "vertex_count": 14462,
+      "bone_count": 51,
+      "shape_key_count": 467,
+      "shape_keys": [
+        "＝＝＝＝ONOFF＝＝＝＝",
+        "Neck",
+        "NeckOFF",
+        "HeadHairOFF",
+        "HeadOFF",
+        "HeadSmall",
+        "EarOFF",
+        "TeekON",
+        "===ほくろ===",
+        "UnderEye1_L",
+        "UnderEye1_R",
+        "UnderEye2_L",
+        "UnderEye2_R",
+        "UnderMouth_L",
+        "UnderMouth_R",
+        "＝＝＝＝リップシンク＝＝＝＝",
+        "lip_sil",
+        "lip_pp",
+        "lip_aa",
+        "lip_oh",
+        "lip_ou",
+        "lip_ih",
+        "lip_th",
+        "lip_nn",
+        "lip_dd",
+        "lip_kk",
+        "lip_ff",
+        "lip_e",
+        "lip_ch",
+        "lip_rr",
+        "lip_ss",
+        "＝＝＝＝まばたき＝＝＝＝",
+        "blink",
+        "look_up",
+        "look_down",
+        "＝＝目＝＝",
+        "eye_big",
+        "eye_small",
+        "eye_thick",
+        "eye_thin",
+        "eye_long",
+        "eye_short",
+        "eye_upper",
+        "eye_lower",
+        "eye_rotation_L",
+        "eye_rotation_R",
+        "eye_up",
+        "eye_down",
+        "eye1_Left",
+        "eye1_Right",
+        "eye_blink",
+        "eye_blink_L",
+        "eye_blink_R",
+        "eye_wink",
+        "eye_wink_L",
+        "eye_wink_R",
+        "eye_open",
+        "eye_open_L",
+        "eye_open_R",
+        "eye_LowerUp"
+      ],
+      "material_count": 4,
+      "materials": [
+        {
+          "name": "Body",
+          "use_nodes": true
+        },
+        {
+          "name": "Phone",
+          "use_nodes": true
+        },
+        {
+          "name": "Skin",
+          "use_nodes": true
+        },
+        {
+          "name": "Under",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 1.478
+    },
+    "Pochi_VRM.fbx": {
+      "mesh_count": 1,
+      "triangle_count": 62817,
+      "vertex_count": 35753,
+      "bone_count": 237,
+      "shape_key_count": 49,
+      "shape_keys": [
+        "＝＝＝＝ONOFF＝＝＝＝",
+        "TeekON",
+        "＝＝＝＝まばたき＝＝＝＝",
+        "blink",
+        "look_up",
+        "look_down",
+        "＝＝目＝＝",
+        "eye_blink",
+        "eye_blink_L",
+        "eye_blink_R",
+        "eye_wink",
+        "eye_wink_L",
+        "eye_wink_R",
+        "===VRM===",
+        "Neutral",
+        "A",
+        "I",
+        "U",
+        "E",
+        "O",
+        "Blink",
+        "Blink_L",
+        "Blink_R",
+        "Fun",
+        "Angry",
+        "Sorrow",
+        "Joy",
+        "LookUp",
+        "LookDown",
+        "LookLeft",
+        "LookRight",
+        "Unknown",
+        "===1.0VRM向け===",
+        "happy",
+        "sad",
+        "relaxed",
+        "surprised",
+        "aa",
+        "ih",
+        "ou",
+        "ee",
+        "oh",
+        "blinkLeft",
+        "blinkRight",
+        "lookUp",
+        "lookDown",
+        "lookLeft",
+        "lookRight",
+        "neutral"
+      ],
+      "material_count": 1,
+      "materials": [
+        {
+          "name": "material",
+          "use_nodes": true
+        }
+      ],
+      "estimated_height_m": 1.555
+    }
+  },
+  "triangle_count": 69925,
+  "vertex_count": 39254,
+  "bone_count": 237,
+  "shape_key_count": 477,
+  "shape_keys": [
+    "＝＝＝＝ONOFF＝＝＝＝",
+    "Neck",
+    "NeckOFF",
+    "HeadHairOFF",
+    "HeadOFF",
+    "HeadSmall",
+    "EarOFF",
+    "TeekON",
+    "===ほくろ===",
+    "UnderEye1_L",
+    "UnderEye1_R",
+    "UnderEye2_L",
+    "UnderEye2_R",
+    "UnderMouth_L",
+    "UnderMouth_R",
+    "＝＝＝＝リップシンク＝＝＝＝",
+    "lip_sil",
+    "lip_pp",
+    "lip_aa",
+    "lip_oh",
+    "lip_ou",
+    "lip_ih",
+    "lip_th",
+    "lip_nn",
+    "lip_dd",
+    "lip_kk",
+    "lip_ff",
+    "lip_e",
+    "lip_ch",
+    "lip_rr",
+    "lip_ss",
+    "＝＝＝＝まばたき＝＝＝＝",
+    "blink",
+    "look_up",
+    "look_down",
+    "＝＝目＝＝",
+    "eye_big",
+    "eye_small",
+    "eye_thick",
+    "eye_thin",
+    "eye_long",
+    "eye_short",
+    "eye_upper",
+    "eye_lower",
+    "eye_rotation_L",
+    "eye_rotation_R",
+    "eye_up",
+    "eye_down",
+    "eye1_Left",
+    "eye1_Right",
+    "eye_blink",
+    "eye_blink_L",
+    "eye_blink_R",
+    "eye_wink",
+    "eye_wink_L",
+    "eye_wink_R",
+    "eye_open",
+    "eye_open_L",
+    "eye_open_R",
+    "eye_LowerUp"
+  ],
+  "material_count": 6,
+  "materials": [
+    {
+      "name": "Body",
+      "use_nodes": true
+    },
+    {
+      "name": "Cloth",
+      "use_nodes": true
+    },
+    {
+      "name": "Hair",
+      "use_nodes": true
+    },
+    {
+      "name": "Phone",
+      "use_nodes": true
+    },
+    {
+      "name": "Shoes",
+      "use_nodes": true
+    },
+    {
+      "name": "Skin",
+      "use_nodes": true
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/01_Maincolor_Cloth_Base_color.png",
+      "size_bytes": 1519413
+    },
+    {
+      "file": "textures/01_Maincolor_Cloth_Base_color02.png",
+      "size_bytes": 1430527
+    },
+    {
+      "file": "textures/01_Maincolor_Hair02_Base_color.png",
+      "size_bytes": 1007716
+    },
+    {
+      "file": "textures/01_Maincolor_Hair03_Base_color.png",
+      "size_bytes": 723159
+    },
+    {
+      "file": "textures/01_Maincolor_Phone.png",
+      "size_bytes": 139018
+    },
+    {
+      "file": "textures/01_Maincolor_Shoes_Base_color.png",
+      "size_bytes": 1101770
+    },
+    {
+      "file": "textures/01_Maincolor_SkinMale.png",
+      "size_bytes": 341661
+    },
+    {
+      "file": "textures/01_Maincolor_Under_Base_color.png",
+      "size_bytes": 488035
+    },
+    {
+      "file": "textures/03_Normal_Phone.png",
+      "size_bytes": 67110
+    },
+    {
+      "file": "textures/04_Mask_Phone.png",
+      "size_bytes": 6870
+    },
+    {
+      "file": "textures/Atlas_00002.png",
+      "size_bytes": 697791
+    },
+    {
+      "file": "textures/BlinkOff.png",
+      "size_bytes": 27525
+    },
+    {
+      "file": "textures/BodyFemale.png",
+      "size_bytes": 404804
+    },
+    {
+      "file": "textures/BodyMale.png",
+      "size_bytes": 391773
+    },
+    {
+      "file": "textures/BodyMask01.png",
+      "size_bytes": 22741
+    },
+    {
+      "file": "textures/BodyMask02.png",
+      "size_bytes": 35222
+    },
+    {
+      "file": "textures/BodyMask03.png",
+      "size_bytes": 91303
+    },
+    {
+      "file": "textures/BodyNeutral.png",
+      "size_bytes": 379661
+    },
+    {
+      "file": "textures/Choice.png",
+      "size_bytes": 17984
+    },
+    {
+      "file": "textures/Cloth Mask.png",
+      "size_bytes": 21264
+    },
+    {
+      "file": "textures/Cloth_Base_color.png",
+      "size_bytes": 1519413
+    },
+    {
+      "file": "textures/Cloth_Base_color02.png",
+      "size_bytes": 1430527
+    },
+    {
+      "file": "textures/Cloth_Base_color03 1.png",
+      "size_bytes": 1429368
+    },
+    {
+      "file": "textures/Cloth_Base_color03.png",
+      "size_bytes": 1429368
+    },
+    {
+      "file": "textures/Cloth_Metallic.png",
+      "size_bytes": 146853
+    },
+    {
+      "file": "textures/Cloth_Mixed_AO.png",
+      "size_bytes": 879607
+    },
+    {
+      "file": "textures/Cloth_Normal_OpenGL.png",
+      "size_bytes": 2472163
+    },
+    {
+      "file": "textures/ContactLock.png",
+      "size_bytes": 29775
+    },
+    {
+      "file": "textures/Controller.png",
+      "size_bytes": 20944
+    },
+    {
+      "file": "textures/DressForm_Base_color.png",
+      "size_bytes": 1678757
+    },
+    {
+      "file": "textures/DressForm_Metallic.png",
+      "size_bytes": 11748
+    },
+    {
+      "file": "textures/DressForm_Mixed_AO.png",
+      "size_bytes": 611391
+    },
+    {
+      "file": "textures/DressForm_Normal_OpenGL.png",
+      "size_bytes": 1921626
+    },
+    {
+      "file": "textures/FaceSelect.png",
+      "size_bytes": 25291
+    },
+    {
+      "file": "textures/Hair Normal.png",
+      "size_bytes": 2786084
+    },
+    {
+      "file": "textures/Hair.png",
+      "size_bytes": 1086210
+    },
+    {
+      "file": "textures/Hair02_Base_color.png",
+      "size_bytes": 1020129
+    },
+    {
+      "file": "textures/Hair02AO.png",
+      "size_bytes": 848108
+    },
+    {
+      "file": "textures/Hair02Mask.png",
+      "size_bytes": 12790
+    },
+    {
+      "file": "textures/Hair02Mask02.png",
+      "size_bytes": 12962
+    },
+    {
+      "file": "textures/Hair02Normal.png",
+      "size_bytes": 2480216
+    },
+    {
+      "file": "textures/Hair03_Base_color.png",
+      "size_bytes": 723159
+    },
+    {
+      "file": "textures/Hair03Normal.png",
+      "size_bytes": 2309845
+    },
+    {
+      "file": "textures/Hair_Mixed_AO.png",
+      "size_bytes": 667829
+    },
+    {
+      "file": "textures/HairAO.png",
+      "size_bytes": 638863
+    },
+    {
+      "file": "textures/HandL.png",
+      "size_bytes": 12912
+    },
+    {
+      "file": "textures/HandR.png",
+      "size_bytes": 13046
+    },
+    {
+      "file": "textures/HandRL.png",
+      "size_bytes": 20616
+    },
+    {
+      "file": "textures/IndexController.png",
+      "size_bytes": 22040
+    },
+    {
+      "file": "textures/item_light 1.png",
+      "size_bytes": 14207
+    },
+    {
+      "file": "textures/Lock.png",
+      "size_bytes": 9575
+    },
+    {
+      "file": "textures/MAT01 1.png",
+      "size_bytes": 232327
+    },
+    {
+      "file": "textures/MAT01.png",
+      "size_bytes": 183509
+    },
+    {
+      "file": "textures/MAT02.png",
+      "size_bytes": 151654
+    },
+    {
+      "file": "textures/MAT03.png",
+      "size_bytes": 662718
+    },
+    {
+      "file": "textures/MAT04.png",
+      "size_bytes": 154921
+    },
+    {
+      "file": "textures/MAT05.png",
+      "size_bytes": 1351848
+    },
+    {
+      "file": "textures/MAT06.png",
+      "size_bytes": 1088464
+    },
+    {
+      "file": "textures/Matcap_02 1.png",
+      "size_bytes": 147342
+    },
+    {
+      "file": "textures/Matcap_02 2.png",
+      "size_bytes": 25035
+    },
+    {
+      "file": "textures/Phone.png",
+      "size_bytes": 139018
+    },
+    {
+      "file": "textures/PowerButton.png",
+      "size_bytes": 14344
+    },
+    {
+      "file": "textures/Quest_BodyFemale.png",
+      "size_bytes": 912314
+    },
+    {
+      "file": "textures/Quest_BodyMale.png",
+      "size_bytes": 887761
+    },
+    {
+      "file": "textures/Quest_BodyNeutral.png",
+      "size_bytes": 838313
+    },
+    {
+      "file": "textures/Quest_Hair.png",
+      "size_bytes": 2158422
+    },
+    {
+      "file": "textures/Quest_Shoes_Base_color 1.png",
+      "size_bytes": 3378966
+    },
+    {
+      "file": "textures/Quest_SkinFemale.png",
+      "size_bytes": 873936
+    },
+    {
+      "file": "textures/QuestController.png",
+      "size_bytes": 18854
+    },
+    {
+      "file": "textures/Settings.png",
+      "size_bytes": 21562
+    },
+    {
+      "file": "textures/Shoes_.png",
+      "size_bytes": 65616
+    },
+    {
+      "file": "textures/Shoes_Base_color 1.png",
+      "size_bytes": 1173320
+    },
+    {
+      "file": "textures/Shoes_Base_color.png",
+      "size_bytes": 1102109
+    },
+    {
+      "file": "textures/Shoes_Metallic.png",
+      "size_bytes": 7584
+    },
+    {
+      "file": "textures/Shoes_Mixed_AO.png",
+      "size_bytes": 773125
+    },
+    {
+      "file": "textures/Shoes_Normal_OpenGL.png",
+      "size_bytes": 1788619
+    },
+    {
+      "file": "textures/SkinAO.png",
+      "size_bytes": 574976
+    },
+    {
+      "file": "textures/SkinFemale.png",
+      "size_bytes": 372529
+    },
+    {
+      "file": "textures/SkinMale.png",
+      "size_bytes": 341661
+    },
+    {
+      "file": "textures/symbol_colors 1.png",
+      "size_bytes": 20672
+    },
+    {
+      "file": "textures/ToolBox.png",
+      "size_bytes": 22940
+    },
+    {
+      "file": "textures/Under_Base_color.png",
+      "size_bytes": 488035
+    },
+    {
+      "file": "textures/Under_Normal_OpenGL.png",
+      "size_bytes": 3126852
+    },
+    {
+      "file": "textures/新規キャンバス1.png",
+      "size_bytes": 181877
+    },
+    {
+      "file": "textures/新規キャンバス4.png",
+      "size_bytes": 148026
+    }
+  ],
+  "uv_guides": [
+    "uv_guides/Body UV.png",
+    "uv_guides/Cloth UV.png",
+    "uv_guides/Hair01 UV.png",
+    "uv_guides/Hair02 UV.png",
+    "uv_guides/Hair03_UV.png",
+    "uv_guides/Shoes UV.png",
+    "uv_guides/Skin UV.png",
+    "uv_guides/UnderUV.png"
+  ],
+  "vrm_spec": {
+    "vrm_version": "VRChat-FBX + VRM",
+    "estimated_height_m": 1.555,
+    "shaders": [
+      "lilToon / MToon (BodyMask01-03, Hair_Mixed_AO, Hair03Normal)"
+    ]
+  }
+}

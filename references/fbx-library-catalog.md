@@ -1,30 +1,48 @@
-# Direct-Access Pure Anime FBX + Materials & Textures Library (122 Models)
+# Direct-Access Pure Anime 3D Library (132 FBX + 2 VRM + 1 PMX)
 
-Seluruh **122 file `.fbx` karakter anime** di bawah ini tersimpan langsung di repositori bersama **1.547 tekstur PNG** (`Diffuse`, `Lightmap`, `Normalmap`, `FaceLightmap` SDF, `Shadow_Ramp`, `MetalMap`, serta atlas mata/rambut/pakaian VRoid), manifest material (`materials.json`), dan shader JSON — siap dibuka langsung oleh agent di Blender, Unity, Unreal, maupun Roblox.
+Seluruh **132 file `.fbx`**, **2 file `.vrm`**, dan **1 file `.pmx`** karakter anime di bawah ini tersimpan langsung di repositori lengkap dengan tekstur PNG, manifest `materials.json`, dan shader JSON — siap dibuka langsung oleh agent di Blender, Unity, Unreal, maupun Roblox.
 
 ```bash
 python scripts/query_vrm.py --local-assets --ext fbx --limit 30
+python scripts/query_vrm.py --local-assets --q vrchat_mmd_anime
 python scripts/query_vrm.py --local-assets --ext fbx --q genshin --limit 25
-python scripts/query_vrm.py --local-assets --ext fbx --q vtuber
+python scripts/query_vrm.py --inspect-asset Pochi
+python scripts/query_vrm.py --inspect-asset Rossi
 python scripts/query_vrm.py --inspect-asset Arlecchino
-python scripts/query_vrm.py --inspect-asset Furina
-python scripts/query_vrm.py --inspect-asset Sendagaya_Shibu
 ```
 
-## 1. Official VRM 1.0 Anime Samples (2 FBX + 2 VRM + Materials/Textures)
+## 1. VRChat & MMD Anime Benchmarks — Pochi & Rossi (10 FBX + 1 PMX + 136 Textures)
+
+Acuan langsung proyek Mira Sela: **Pochi v1.2.0** (9 `.fbx` lengkap termasuk `Pochi.fbx`, `Pochi_Sotai.fbx`, `Pochi_VRM.fbx`, `Hair01–03.fbx`, `Pochi_Dress.fbx`, 85 tekstur + UV guides) dan **Rossi** (`Rossi.fbx` rigged 441 bone + `Rossi.pmx` asli + 51 tekstur NPR/SDF/Normal/LUT).
+
+| Model | Size | Tris | Bones | Expr | Mats | Tex | Height | Path & Manifest |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| `DoressForm.fbx` | 0.38 MB | 8,576 | 1 | 14 | 1 | 85 | 1.37m | `assets/fbx/vrchat_mmd_anime/Pochi/DoressForm.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Hair01.fbx` | 1.09 MB | 17,497 | 105 | 8 | 1 | 85 | 0.24m | `assets/fbx/vrchat_mmd_anime/Pochi/Hair01.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Hair02.fbx` | 0.83 MB | 16,964 | 4 | 6 | 1 | 85 | 0.22m | `assets/fbx/vrchat_mmd_anime/Pochi/Hair02.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Hair03.fbx` | 0.92 MB | 11,071 | 116 | 5 | 1 | 85 | 0.71m | `assets/fbx/vrchat_mmd_anime/Pochi/Hair03.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Pochi.fbx` | 10.08 MB | 69,925 | 237 | 477 | 6 | 85 | 1.55m | `assets/fbx/vrchat_mmd_anime/Pochi/Pochi.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Pochi_Dress.fbx` | 2.18 MB | 26,882 | 127 | 2 | 2 | 85 | 1.32m | `assets/fbx/vrchat_mmd_anime/Pochi/Pochi_Dress.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Pochi_Sotai.fbx` | 5.34 MB | 26,910 | 51 | 467 | 4 | 85 | 1.48m | `assets/fbx/vrchat_mmd_anime/Pochi/Pochi_Sotai.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Pochi_Sotai_A.fbx` | 5.34 MB | 26,910 | 51 | 467 | 4 | 85 | 1.48m | `assets/fbx/vrchat_mmd_anime/Pochi/Pochi_Sotai_A.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Pochi_VRM.fbx` | 3.33 MB | 62,817 | 237 | 49 | 1 | 85 | 1.55m | `assets/fbx/vrchat_mmd_anime/Pochi/Pochi_VRM.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Pochi/materials.json) |
+| `Rossi.fbx` | 4.30 MB | 81,532 | 441 | 0 | 15 | 51 | 1.59m | `assets/fbx/vrchat_mmd_anime/Rossi/Rossi.fbx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Rossi/materials.json) |
+| `Rossi.pmx` | 4.70 MB | 81,532 | 441 | 0 | 15 | 51 | 1.59m | `assets/fbx/vrchat_mmd_anime/Rossi/Rossi.pmx` · [materials.json](../assets/fbx/vrchat_mmd_anime/Rossi/materials.json) |
+
+## 2. Official VRM 1.0 Anime Samples (2 FBX + 2 VRM + Materials/Textures)
 
 Acuan standar VRM 1.0 resmi dengan MToon 1.0, SpringBone, Constraints, dan 18 Expressions.
 
-| Model (`.fbx`) | Size | Tris | Bones | Expr | Mats | Tex | Height | Path & Manifest |
+| Model | Size | Tris | Bones | Expr | Mats | Tex | Height | Path & Manifest |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | `Seed-san.fbx` | 5.90 MB | 45,138 | 51 | 18 | 17 | 8 | 1.58m | `assets/samples/Seed-san.fbx` · [materials.json](../assets/samples/Seed-san_materials/materials.json) |
 | `VRM1_Constraint_Twist_Sample.fbx` | 3.10 MB | 36,550 | 54 | 18 | 13 | 13 | 1.61m | `assets/samples/VRM1_Constraint_Twist_Sample.fbx` · [materials.json](../assets/samples/VRM1_Constraint_Twist_Sample_materials/materials.json) |
 
-## 2. Anime VTuber / VRoid Collection (14 FBX + 210 PNG Textures + Materials)
+## 3. Anime VTuber / VRoid Collection (14 FBX + 210 PNG Textures + Materials)
 
 Karakter anime VTuber perempuan, laki-laki, gothic, base body, serta studi topologi rambut (`HairSample_Female` / `HairSample_Male`).
 
-| Model (`.fbx`) | Size | Tris | Bones | Expr | Mats | Tex | Height | Path & Manifest |
+| Model | Size | Tris | Bones | Expr | Mats | Tex | Height | Path & Manifest |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | `AvatarSample_A.fbx` | 1.94 MB | 24,934 | 54 | 15 | 17 | 17 | 1.61m | `assets/fbx/vtuber_anime/AvatarSample_A/AvatarSample_A.fbx` · [materials.json](../assets/fbx/vtuber_anime/AvatarSample_A/materials.json) |
 | `AvatarSample_B.fbx` | 2.14 MB | 28,372 | 54 | 15 | 19 | 19 | 1.58m | `assets/fbx/vtuber_anime/AvatarSample_B/AvatarSample_B.fbx` · [materials.json](../assets/fbx/vtuber_anime/AvatarSample_B/materials.json) |
@@ -41,11 +59,11 @@ Karakter anime VTuber perempuan, laki-laki, gothic, base body, serta studi topol
 | `Vita.fbx` | 2.11 MB | 26,210 | 54 | 15 | 16 | 16 | 1.71m | `assets/fbx/vtuber_anime/Vita/Vita.fbx` · [materials.json](../assets/fbx/vtuber_anime/Vita/materials.json) |
 | `Vivi.fbx` | 2.10 MB | 25,914 | 54 | 15 | 16 | 16 | 1.41m | `assets/fbx/vtuber_anime/Vivi/Vivi.fbx` · [materials.json](../assets/fbx/vtuber_anime/Vivi/materials.json) |
 
-## 3. Genshin Impact AAA Anime Game Collection (106 FBX + 1,316 PNG Textures + Shader JSONs)
+## 4. Genshin Impact AAA Anime Game Collection (106 FBX + 1,316 PNG Textures + Shader JSONs)
 
 106 karakter anime game AAA lintas 5 arketipe tubuh (`tall_female_lady`, `medium_female_girl`, `chibi_short_female`, `tall_male`, `medium_male_boy`), lengkap dengan 45–47 BlendShape wajah, `Diffuse`, `Lightmap`, `Normalmap`, `FaceLightmap` SDF, `Shadow_Ramp`, `MetalMap`, dan `shader_materials/*.json`.
 
-| Model (`.fbx`) | Size | Tris | Bones | Expr | Mats | Tex | Height | Path & Manifest |
+| Model | Size | Tris | Bones | Expr | Mats | Tex | Height | Path & Manifest |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | `Aether.fbx` | 1.16 MB | 17,856 | 88 | 47 | 4 | 10 | 1.70m | `assets/fbx/genshin_anime/Aether/Aether.fbx` · [materials.json](../assets/fbx/genshin_anime/Aether/materials.json) |
 | `Albedo.fbx` | 1.27 MB | 19,759 | 87 | 47 | 5 | 10 | 1.70m | `assets/fbx/genshin_anime/Albedo/Albedo.fbx` · [materials.json](../assets/fbx/genshin_anime/Albedo/materials.json) |

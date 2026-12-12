@@ -635,41 +635,40 @@ def prepare_genshin_collection_https(tree_repo: Path, max_count: int, dl_workers
 
 
 def optimize_genshin_textures(max_dim: int = 1024) -> None:
-    """Downscale oversized >1024px Diffuse/Lightmap/Normalmap PNGs while preserving Shadow Ramps intact."""
-    ps_script = f"""
-Add-Type -AssemblyName System.Drawing
-$root = "{ROOT / 'assets' / 'fbx' / 'genshin_anime'}"
-$resized = 0
-foreach ($p in Get-ChildItem $root -Recurse -Filter "*.png") {{
-    if ($p.Name -match "Ramp|MetalMap|Face_Shadow|FaceLightmap") {{ continue }}
-    if ($p.Length -lt 350KB) {{ continue }}
-    try {{
-        $img = [System.Drawing.Image]::FromFile($p.FullName)
-        $w = $img.Width; $h = $img.Height
-        if ([Math]::Max($w, $h) -le {max_dim}) {{ $img.Dispose(); continue }}
-        $scale = {max_dim}.0 / [Math]::Max($w, $h)
-        $nw = [int][Math]::Round($w * $scale)
-        $nh = [int][Math]::Round($h * $scale)
-        $bmp = New-Object System.Drawing.Bitmap($nw, $nh, [System.Drawing.Imaging.PixelFormat]::Format32bppArgb)
-        $g = [System.Drawing.Graphics]::FromImage($bmp)
-        $g.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
-        $g.DrawImage($img, 0, 0, $nw, $nh)
-        $img.Dispose()
-        $tmp = $p.FullName + ".tmp.png"
-        $bmp.Save($tmp, [System.Drawing.Imaging.ImageFormat]::Png)
-        $g.Dispose(); $bmp.Dispose()
-        Move-Item -Force $tmp $p.FullName
-        $resized++
-    }} catch {{
-        Write-Warning "Skip $($p.Name): $_"
-    }}
-}}
-Write-Output "[opt] Resized $resized oversized Genshin PNG textures to max {max_dim}px."
+    """Downscale oversized >1024px PNGs via Blender CHANNEL_PACKED (preserves RGB when Alpha=0)."""
+    blender_bin = vrm_assets.find_blender()
+    if not blender_bin:
+        return
+    py = f"""
+import bpy
+from pathlib import Path
+root = Path(r"{ROOT / 'assets' / 'fbx' / 'genshin_anime'}")
+resized = 0
+for p in sorted(root.rglob("*.png")):
+    if any(k in p.name for k in ("Ramp", "MetalMap", "Face_Shadow", "FaceLightmap")):
+        continue
+    if p.stat().st_size < 350_000:
+        continue
+    try:
+        img = bpy.data.images.load(str(p), check_existing=False)
+        img.alpha_mode = "CHANNEL_PACKED"
+        w, h = img.size[0], img.size[1]
+        if max(w, h) > {max_dim}:
+            scale = float({max_dim}) / float(max(w, h))
+            img.scale(max(16, int(round(w * scale))), max(16, int(round(h * scale))))
+            img.filepath_raw = str(p)
+            img.file_format = "PNG"
+            img.save()
+            resized += 1
+        bpy.data.images.remove(img)
+    except Exception:
+        pass
+print(f"[opt] Safely resized {{resized}} oversized Genshin PNG textures to max {max_dim}px (CHANNEL_PACKED).")
 """
-    res = subprocess.run(["powershell", "-NoProfile", "-Command", ps_script], capture_output=True, text=True, timeout=300)
-    print(res.stdout.strip(), flush=True)
-    if res.stderr.strip():
-        print(res.stderr.strip()[:500], file=sys.stderr)
+    res = subprocess.run([blender_bin, "--background", "--factory-startup", "--python-expr", py], capture_output=True, text=True, timeout=300)
+    for line in res.stdout.splitlines():
+        if "[opt]" in line:
+            print(line, flush=True)
 
 
 def run_blender_batches(jobs: list[dict[str, Any]], blender_bin: str, workers: int) -> list[dict[str, Any]]:
