@@ -1,0 +1,246 @@
+{
+  "scraped_at_utc": "2026-12-12T10:41:45Z",
+  "source": "https://booth.pm/en/browse/3D%20Characters (max_price=0, adult=omit, VRM union)",
+  "total_items": 959,
+  "fully_free_count": 959,
+  "free_tier_breakdown": {
+    "fully_free": 959
+  },
+  "primary_style_counts": {
+    "general_stylized": 269,
+    "vroid_anime": 215,
+    "mascot_creature": 89,
+    "low_poly_retro": 76,
+    "kemono_furry": 64,
+    "anime_character": 53,
+    "fantasy_gothic": 49,
+    "male_anime": 45,
+    "mecha_scifi": 40,
+    "base_body": 40,
+    "chibi_deformed": 19
+  },
+  "style_tag_counts": {
+    "anime": 393,
+    "vroid_made": 326,
+    "general_stylized": 269,
+    "female": 123,
+    "kemono_furry": 114,
+    "mascot_creature": 103,
+    "low_poly_retro": 78,
+    "fantasy_gothic": 74,
+    "male": 63,
+    "mecha_scifi": 53,
+    "base_body": 40,
+    "chibi_deformed": 30
+  },
+  "format_counts": {
+    "vrm": 959,
+    "vrm_direct": 362,
+    "vroid": 319,
+    "fbx": 121,
+    "blend": 116,
+    "unitypackage": 98,
+    "pmx_mmd": 60,
+    "psd_textures": 19,
+    "glb_gltf": 8
+  },
+  "vrm_version_counts": {
+    "unspecified": 865,
+    "1.0": 54,
+    "0.x": 49
+  },
+  "shader_counts": {
+    "lilToon": 33,
+    "MToon": 15,
+    "UTS": 6,
+    "Poiyomi": 6,
+    "Arktoon": 1,
+    "Unlit": 1
+  },
+  "rig_feature_counts": {
+    "VRChat": 325,
+    "Cluster": 247,
+    "VSeeFace_VTuber": 242,
+    "Quest_Android": 70,
+    "MMD": 60,
+    "LipSync": 48,
+    "EyeTracking": 44,
+    "Humanoid": 38,
+    "SpringBone": 30,
+    "ARKit_PerfectSync": 29,
+    "FBT": 22,
+    "PhysBones": 12,
+    "DynamicBone": 2
+  },
+  "creation_tool_counts": {
+    "VRoid Studio": 310,
+    "Unity": 157,
+    "Blender": 116,
+    "VRM Posing/UniVRM": 9
+  },
+  "license_flag_counts": {
+    "modify_ok": 77,
+    "commercial_ok": 70,
+    "VN3": 32,
+    "redistribute_no": 31,
+    "credit_optional": 22,
+    "commercial_no": 19,
+    "vtuber_stream_ok": 12,
+    "credit_required": 10,
+    "CC-BY": 7,
+    "CC0": 5,
+    "MIT": 1
+  },
+  "top_tags": {
+    "VRM": 572,
+    "3D Model": 374,
+    "VRChat": 280,
+    "VRoid": 220,
+    "3D Character": 204,
+    "アバター": 202,
+    "cluster": 189,
+    "無料": 126,
+    "3D": 122,
+    "virtual youtuber": 98,
+    "VRMモデル": 95,
+    "VROIDSTUDIO": 95,
+    "VRC想定モデル": 88,
+    "FBX": 74,
+    "無料配布": 56,
+    "Blender": 49,
+    "Original": 49,
+    "free": 49,
+    "Quest対応": 41,
+    "メタバース": 39,
+    "cluster対応": 38,
+    "VRM対応": 37,
+    "3Dアバター": 37,
+    "VRMアバター": 37,
+    "無料DL": 33,
+    "furry": 31,
+    "MMD": 31,
+    "3DCG": 30,
+    "kawaii": 30,
+    "Unity": 29,
+    "clusterアバター": 29,
+    "無料アバター": 29,
+    "Cluster": 25,
+    "Girl": 25,
+    "Animals": 25,
+    "VRM形式": 25,
+    "メカ": 21,
+    "ロボット": 21,
+    "vrm model": 21,
+    "ローポリ": 20
+  },
+  "polycount_overall": {
+    "count": 114,
+    "min": 253,
+    "p25": 5099,
+    "median": 24920,
+    "p75": 40623,
+    "p90": 57614,
+    "max": 89426
+  },
+  "polycount_by_style": {
+    "anime": {
+      "count": 35,
+      "min": 253,
+      "p25": 13986,
+      "median": 28000,
+      "p75": 38319,
+      "p90": 52694,
+      "max": 89426
+    },
+    "chibi_deformed": {
+      "count": 5,
+      "min": 2788,
+      "p25": 3962,
+      "median": 9044,
+      "p75": 31532,
+      "p90": 31536,
+      "max": 31538
+    },
+    "fantasy_gothic": {
+      "count": 6,
+      "min": 1540,
+      "p25": 13882,
+      "median": 15080,
+      "p75": 25160,
+      "p90": 36240,
+      "max": 44254
+    },
+    "female": {
+      "count": 10,
+      "min": 256,
+      "p25": 28836,
+      "median": 36400,
+      "p75": 43486,
+      "p90": 48642,
+      "max": 57528
+    },
+    "general_stylized": {
+      "count": 24,
+      "min": 17904,
+      "p25": 22766,
+      "median": 38576,
+      "p75": 58167,
+      "p90": 65081,
+      "max": 66851
+    },
+    "kemono_furry": {
+      "count": 30,
+      "min": 1920,
+      "p25": 7781,
+      "median": 23950,
+      "p75": 37536,
+      "p90": 51827,
+      "max": 89426
+    },
+    "low_poly_retro": {
+      "count": 36,
+      "min": 253,
+      "p25": 1735,
+      "median": 2776,
+      "p75": 4036,
+      "p90": 7466,
+      "max": 9400
+    },
+    "male": {
+      "count": 6,
+      "min": 3519,
+      "p25": 22978,
+      "median": 35193,
+      "p75": 37696,
+      "p90": 49265,
+      "max": 60588
+    },
+    "mascot_creature": {
+      "count": 14,
+      "min": 256,
+      "p25": 2607,
+      "median": 11022,
+      "p75": 25014,
+      "p90": 39472,
+      "max": 76956
+    },
+    "mecha_scifi": {
+      "count": 7,
+      "min": 2600,
+      "p25": 18047,
+      "median": 41932,
+      "p75": 47588,
+      "p90": 53777,
+      "max": 57651
+    },
+    "vroid_made": {
+      "count": 21,
+      "min": 3519,
+      "p25": 23036,
+      "median": 33429,
+      "p75": 38949,
+      "p90": 49592,
+      "max": 89426
+    }
+  }
+}

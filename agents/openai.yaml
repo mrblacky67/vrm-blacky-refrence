@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRM Blacky Reference"
+  short_description: "Database referensi model VRM 3D gratis dari Booth.pm dan panduan pembuatan karakter 3D"
+  default_prompt: "Pakai $vrm-blacky-reference untuk mencari referensi model VRM gratis dari Booth.pm beserta budget poligon, rig, dan gaya untuk membuat karakter 3D baru."
