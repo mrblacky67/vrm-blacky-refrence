@@ -1,0 +1,594 @@
+{
+  "slug": "Sendagaya_Shibu",
+  "name": "Sendagaya Shibu (CC0 Anime Male VTuber)",
+  "collection": "vtuber_vroid_anime",
+  "style": "anime_vtuber_male_cc0",
+  "license": "CC0 1.0 Public Domain (pixiv VRoid)",
+  "source": "https://github.com/madjin/vrm-samples",
+  "fbx_file": "Sendagaya_Shibu.fbx",
+  "fbx_size_bytes": 2434316,
+  "embed_textures": true,
+  "mesh_count": 4,
+  "triangle_count": 34475,
+  "vertex_count": 25383,
+  "bone_count": 129,
+  "bone_names_sample": [
+    "Root",
+    "J_Bip_C_Hips",
+    "J_Bip_C_Spine",
+    "J_Bip_C_Chest",
+    "J_Bip_C_UpperChest",
+    "J_Sec_L_Bust1",
+    "J_Sec_L_Bust2",
+    "J_Sec_R_Bust1",
+    "J_Sec_R_Bust2",
+    "J_Bip_C_Neck",
+    "J_Bip_C_Head",
+    "J_Adj_L_FaceEyeSet",
+    "J_Adj_L_FaceEye",
+    "J_Adj_R_FaceEyeSet",
+    "J_Adj_R_FaceEye",
+    "HairJoint-a04788eb-7a77-4b6e-95a1-3f403354b3fc",
+    "HairJoint-535acb8b-04f1-4807-8564-bcde390e8d9d",
+    "HairJoint-07972c93-5c49-440c-aab6-666d97f53896",
+    "HairJoint-c35bc030-3da3-4d49-ab7c-4aabeedc2de1",
+    "HairJoint-900f4eb5-ad8f-49c8-a862-358f11add7c6",
+    "HairJoint-b6fab7f2-19e4-4f4c-9184-b1dfe71f0e31",
+    "HairJoint-f24a30fb-6c62-40b1-b06f-0e969332fc96",
+    "HairJoint-6346d9ad-cf3d-482c-b671-f83145042ac7",
+    "HairJoint-09341a53-cba3-4835-b2d0-91b5066b5dda",
+    "HairJoint-0db13061-2c8b-4731-b8fe-864e6080e928",
+    "HairJoint-3e473c0c-8279-48c2-89f4-1210d66869f9",
+    "HairJoint-051a7dfd-721e-44bf-9ceb-3b2117bf45c1",
+    "HairJoint-47abc8e5-1a6d-4b56-a4a2-ce87870c9c4b",
+    "HairJoint-1275757f-6fe5-4d78-be03-7138f9d26007",
+    "HairJoint-74486861-7fd4-4229-a39c-53391b427112"
+  ],
+  "shape_key_count": 41,
+  "shape_keys": [
+    "target_0",
+    "target_1",
+    "target_2",
+    "target_3",
+    "target_4",
+    "target_5",
+    "target_6",
+    "target_7",
+    "target_8",
+    "target_9",
+    "target_10",
+    "target_11",
+    "target_12",
+    "target_13",
+    "target_14",
+    "target_15",
+    "target_16",
+    "target_17",
+    "target_18",
+    "target_19",
+    "target_20",
+    "target_21",
+    "target_22",
+    "target_23",
+    "target_24",
+    "target_25",
+    "target_26",
+    "target_27",
+    "target_28",
+    "target_29",
+    "target_30",
+    "target_31",
+    "target_32",
+    "target_33",
+    "target_34",
+    "target_35",
+    "target_36",
+    "target_37",
+    "target_38",
+    "target_39",
+    "target_40"
+  ],
+  "material_count": 17,
+  "materials": [
+    {
+      "name": "F00_000_00_EyeExtra_01_EYE",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_00_EyeExtra_01",
+          "filepath": "00_F00_000_00_EyeExtra_01.png",
+          "size": [
+            512,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_00_EyeHighlight_00_EYE",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_EyeHighlight_00",
+          "filepath": "01_F00_000_EyeHighlight_00.png",
+          "size": [
+            1024,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_00_EyeIris_00_EYE",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_EyeIris_00",
+          "filepath": "02_F00_000_EyeIris_00.png",
+          "size": [
+            1024,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_00_EyeWhite_00_EYE",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_EyeWhite_00",
+          "filepath": "03_F00_000_EyeWhite_00.png",
+          "size": [
+            1024,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_00_Face_00_SKIN",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_Face_00",
+          "filepath": "04_F00_000_Face_00.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_00_FaceBrow_00_FACE",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_FaceBrow_00",
+          "filepath": "05_F00_000_FaceBrow_00.png",
+          "size": [
+            1024,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_00_FaceEyelash_00_FACE",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_FaceEyelash_00",
+          "filepath": "06_F00_000_FaceEyelash_00.png",
+          "size": [
+            1024,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_00_FaceEyeline_00_FACE",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_FaceEyeline_00",
+          "filepath": "07_F00_000_FaceEyeline_00.png",
+          "size": [
+            1024,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_00_FaceMouth_00_FACE",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_FaceMouth_00",
+          "filepath": "08_F00_000_FaceMouth_00.png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_Hair_00_HAIR_01",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_Hair_00_01",
+          "filepath": "09_F00_000_Hair_00_01.png",
+          "size": [
+            512,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_Hair_00_HAIR_02",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_Hair_00_02",
+          "filepath": "10_F00_000_Hair_00_02.png",
+          "size": [
+            512,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_000_HairBack_00_HAIR",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_000_HairBack_00",
+          "filepath": "11_F00_000_HairBack_00.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_001_01_AccessoryNeck_01_CLOTH",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_001_Accessory_01",
+          "filepath": "12_F00_001_Accessory_01.png",
+          "size": [
+            256,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_001_01_Body_00_SKIN",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_001_Body_00",
+          "filepath": "13_F00_001_Body_00.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_001_01_Bottoms_01_CLOTH",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_001_Bottoms_01",
+          "filepath": "14_F00_001_Bottoms_01.png",
+          "size": [
+            1024,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_001_01_Shoes_01_CLOTH",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_001_Shoes_01",
+          "filepath": "15_F00_001_Shoes_01.png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "F00_001_01_Tops_01_CLOTH",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "F00_001_Tops_01",
+          "filepath": "16_F00_001_Tops_01.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/00_F00_000_00_EyeExtra_01.png",
+      "width": 512,
+      "height": 256,
+      "size_bytes": 32421
+    },
+    {
+      "file": "textures/01_F00_000_EyeHighlight_00.png",
+      "width": 1024,
+      "height": 512,
+      "size_bytes": 19117
+    },
+    {
+      "file": "textures/02_F00_000_EyeIris_00.png",
+      "width": 1024,
+      "height": 512,
+      "size_bytes": 178583
+    },
+    {
+      "file": "textures/03_F00_000_EyeWhite_00.png",
+      "width": 1024,
+      "height": 512,
+      "size_bytes": 163846
+    },
+    {
+      "file": "textures/04_F00_000_Face_00.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 683563
+    },
+    {
+      "file": "textures/05_F00_000_FaceBrow_00.png",
+      "width": 1024,
+      "height": 256,
+      "size_bytes": 27230
+    },
+    {
+      "file": "textures/06_F00_000_FaceEyelash_00.png",
+      "width": 1024,
+      "height": 256,
+      "size_bytes": 72193
+    },
+    {
+      "file": "textures/07_F00_000_FaceEyeline_00.png",
+      "width": 1024,
+      "height": 256,
+      "size_bytes": 53091
+    },
+    {
+      "file": "textures/08_F00_000_FaceMouth_00.png",
+      "width": 512,
+      "height": 512,
+      "size_bytes": 123838
+    },
+    {
+      "file": "textures/09_F00_000_Hair_00_01.png",
+      "width": 512,
+      "height": 1024,
+      "size_bytes": 184732
+    },
+    {
+      "file": "textures/10_F00_000_Hair_00_02.png",
+      "width": 512,
+      "height": 1024,
+      "size_bytes": 218378
+    },
+    {
+      "file": "textures/11_F00_000_HairBack_00.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 287892
+    },
+    {
+      "file": "textures/12_F00_001_Accessory_01.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 65964
+    },
+    {
+      "file": "textures/13_F00_001_Body_00.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 659025
+    },
+    {
+      "file": "textures/14_F00_001_Bottoms_01.png",
+      "width": 1024,
+      "height": 512,
+      "size_bytes": 309325
+    },
+    {
+      "file": "textures/15_F00_001_Shoes_01.png",
+      "width": 512,
+      "height": 512,
+      "size_bytes": 147630
+    },
+    {
+      "file": "textures/16_F00_001_Tops_01.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 808765
+    }
+  ],
+  "vrm_spec": {
+    "file_name": "Sendagaya_Shibu.glb",
+    "file_size_bytes": 17049284,
+    "file_size_mb": 16.26,
+    "vrm_version": "0.x (VRoidStudio-0.8.1)",
+    "generator": "UniGLTF-1.24",
+    "meta": {
+      "name": "Sendagaya Shibu",
+      "version": "",
+      "authors": [],
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "commercialUssageName": "Allow",
+      "allowedUserName": "Everyone"
+    },
+    "mesh_count": 3,
+    "primitive_count": 65,
+    "vertex_count": 793030,
+    "triangle_count": 34395,
+    "material_count": 17,
+    "texture_count": 30,
+    "node_count": 134,
+    "estimated_height_m": 1.616,
+    "humanoid_bone_count": 54,
+    "humanoid_bones": {
+      "hips": "J_Bip_C_Hips",
+      "leftUpperLeg": "J_Bip_L_UpperLeg",
+      "rightUpperLeg": "J_Bip_R_UpperLeg",
+      "leftLowerLeg": "J_Bip_L_LowerLeg",
+      "rightLowerLeg": "J_Bip_R_LowerLeg",
+      "leftFoot": "J_Bip_L_Foot",
+      "rightFoot": "J_Bip_R_Foot",
+      "spine": "J_Bip_C_Spine",
+      "chest": "J_Bip_C_Chest",
+      "neck": "J_Bip_C_Neck",
+      "head": "J_Bip_C_Head",
+      "leftShoulder": "J_Bip_L_Shoulder",
+      "rightShoulder": "J_Bip_R_Shoulder",
+      "leftUpperArm": "J_Bip_L_UpperArm",
+      "rightUpperArm": "J_Bip_R_UpperArm",
+      "leftLowerArm": "J_Bip_L_LowerArm",
+      "rightLowerArm": "J_Bip_R_LowerArm",
+      "leftHand": "J_Bip_L_Hand",
+      "rightHand": "J_Bip_R_Hand",
+      "leftToes": "J_Bip_L_ToeBase",
+      "rightToes": "J_Bip_R_ToeBase",
+      "leftEye": "J_Adj_L_FaceEye",
+      "rightEye": "J_Adj_R_FaceEye",
+      "leftThumbProximal": "J_Bip_L_Thumb1",
+      "leftThumbIntermediate": "J_Bip_L_Thumb2",
+      "leftThumbDistal": "J_Bip_L_Thumb3",
+      "leftIndexProximal": "J_Bip_L_Index1",
+      "leftIndexIntermediate": "J_Bip_L_Index2",
+      "leftIndexDistal": "J_Bip_L_Index3",
+      "leftMiddleProximal": "J_Bip_L_Middle1",
+      "leftMiddleIntermediate": "J_Bip_L_Middle2",
+      "leftMiddleDistal": "J_Bip_L_Middle3",
+      "leftRingProximal": "J_Bip_L_Ring1",
+      "leftRingIntermediate": "J_Bip_L_Ring2",
+      "leftRingDistal": "J_Bip_L_Ring3",
+      "leftLittleProximal": "J_Bip_L_Little1",
+      "leftLittleIntermediate": "J_Bip_L_Little2",
+      "leftLittleDistal": "J_Bip_L_Little3",
+      "rightThumbProximal": "J_Bip_R_Thumb1",
+      "rightThumbIntermediate": "J_Bip_R_Thumb2",
+      "rightThumbDistal": "J_Bip_R_Thumb3",
+      "rightIndexProximal": "J_Bip_R_Index1",
+      "rightIndexIntermediate": "J_Bip_R_Index2",
+      "rightIndexDistal": "J_Bip_R_Index3",
+      "rightMiddleProximal": "J_Bip_R_Middle1",
+      "rightMiddleIntermediate": "J_Bip_R_Middle2",
+      "rightMiddleDistal": "J_Bip_R_Middle3",
+      "rightRingProximal": "J_Bip_R_Ring1",
+      "rightRingIntermediate": "J_Bip_R_Ring2",
+      "rightRingDistal": "J_Bip_R_Ring3",
+      "rightLittleProximal": "J_Bip_R_Little1",
+      "rightLittleIntermediate": "J_Bip_R_Little2",
+      "rightLittleDistal": "J_Bip_R_Little3",
+      "upperChest": "J_Bip_C_UpperChest"
+    },
+    "expression_count": 15,
+    "expressions": [
+      "neutral",
+      "a",
+      "i",
+      "u",
+      "e",
+      "o",
+      "blink",
+      "blink_l",
+      "blink_r",
+      "angry",
+      "fun",
+      "joy",
+      "sorrow",
+      "custom:Surprised",
+      "custom:Extra"
+    ],
+    "morph_target_count": 0,
+    "arkit_likely": false,
+    "spring_bone_chains": 16,
+    "spring_bone_joints": 22,
+    "spring_bone_colliders": 28,
+    "shaders": [
+      "VRM/MToon"
+    ]
+  }
+}

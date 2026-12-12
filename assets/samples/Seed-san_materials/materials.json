@@ -1,0 +1,587 @@
+{
+  "slug": "Seed-san",
+  "name": "Seed-san (Stylized Anime VRM 1.0)",
+  "collection": "vrm1_official_anime",
+  "style": "anime_stylized_vrm1",
+  "license": "VRM Public License 1.0 (VirtualCast, Inc.)",
+  "source": "https://github.com/vrm-c/vrm-specification/tree/master/samples/Seed-san",
+  "fbx_file": "Seed-san.fbx",
+  "fbx_size_bytes": 6190620,
+  "embed_textures": true,
+  "mesh_count": 6,
+  "triangle_count": 45138,
+  "vertex_count": 34101,
+  "bone_count": 132,
+  "bone_names_sample": [
+    "hips",
+    "spine",
+    "chest",
+    "bag_rope_L",
+    "bag_rope_L.001",
+    "bag_rope_L.002",
+    "bag_rope_R",
+    "bag_rope_R.001",
+    "bag_rope_R.002",
+    "bagpack",
+    "robo_root_pole",
+    "robo_shoulder.L",
+    "robo_upper_arm.L",
+    "robo_forearm.L",
+    "robo_hand.L",
+    "robo_palm.01.L",
+    "robo_f_index.01.L",
+    "robo_f_index.02.L",
+    "robo_f_index.03.L",
+    "robo_thumb.01.L",
+    "robo_thumb.02.L",
+    "robo_thumb.03.L",
+    "robo_palm.02.L",
+    "robo_f_middle.01.L",
+    "robo_f_middle.02.L",
+    "robo_f_middle.03.L",
+    "robo_palm.03.L",
+    "robo_f_ring.01.L",
+    "robo_f_ring.02.L",
+    "robo_f_ring.03.L"
+  ],
+  "shape_key_count": 43,
+  "shape_keys": [
+    "eye_close",
+    "blink_L",
+    "blink_R",
+    "eye_open",
+    "eye_smile",
+    "eye_brow_up",
+    "eye_brow_up_L",
+    "eye_brow_up_R",
+    "eye_brow_down",
+    "eye_brow_down_L",
+    "eye_brow_down_R",
+    "eye_small",
+    "eye_no_hilight",
+    "eye_black_big",
+    "eye_black_small",
+    "eye_star",
+    "eye_V",
+    "eye_zitome",
+    "shock_plane",
+    "eye_angry",
+    "cheek",
+    "cheek_pop",
+    "mouse_open",
+    "mouth_wide",
+    "mouth_short",
+    "lip_a",
+    "lip_i",
+    "lip_u",
+    "lip_e",
+    "lip_o",
+    "lip_w",
+    "lip_up",
+    "lip_down",
+    "face_happy",
+    "face_angry",
+    "face_sad",
+    "face_relax",
+    "face_relax2",
+    "face_surprise",
+    "look_up",
+    "look_down",
+    "look_left",
+    "look_right"
+  ],
+  "material_count": 17,
+  "materials": [
+    {
+      "name": "anim_logo",
+      "use_nodes": true,
+      "base_color": [
+        0.0189,
+        0.1713,
+        0.2789,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "textures": []
+    },
+    {
+      "name": "arm_mat",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "robo_arm",
+          "filepath": "06_robo_arm.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "arm_plastic",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "robo_arm",
+          "filepath": "06_robo_arm.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "armgear_plastic",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "wear",
+          "filepath": "07_wear.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "backpack_metal",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.525,
+      "textures": [
+        {
+          "image_name": "backpack",
+          "filepath": "00_backpack.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "nm_backpack_normals",
+          "filepath": "04_nm_backpack_normals.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "backpack_nm",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.657,
+      "textures": [
+        {
+          "image_name": "backpack",
+          "filepath": "00_backpack.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "nm_backpack_normals",
+          "filepath": "04_nm_backpack_normals.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "backpack_plastic",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.545,
+      "textures": [
+        {
+          "image_name": "backpack",
+          "filepath": "00_backpack.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "image_name": "nm_backpack_normals",
+          "filepath": "04_nm_backpack_normals.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "body_bake",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "body",
+          "filepath": "01_body.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "body_nm",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "body",
+          "filepath": "01_body.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "eye",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "faceparts",
+          "filepath": "02_faceparts.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "eye_trans",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "faceparts",
+          "filepath": "02_faceparts.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "glass",
+      "use_nodes": true,
+      "base_color": [
+        0.0355,
+        0.0355,
+        0.0355,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.0,
+      "textures": []
+    },
+    {
+      "name": "green_emit",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 1.0,
+      "textures": [
+        {
+          "image_name": "backpack",
+          "filepath": "00_backpack.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hair",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "hair",
+          "filepath": "03_hair.png",
+          "size": [
+            512,
+            512
+          ]
+        }
+      ]
+    },
+    {
+      "name": "huku_bake",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "wear",
+          "filepath": "07_wear.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "robo_face",
+      "use_nodes": true,
+      "base_color": null,
+      "metallic": null,
+      "roughness": null,
+      "textures": [
+        {
+          "image_name": "planekun_face",
+          "filepath": "05_planekun_face.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wear_metal",
+      "use_nodes": true,
+      "base_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.639,
+      "textures": [
+        {
+          "image_name": "wear",
+          "filepath": "07_wear.png",
+          "size": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "file": "textures/00_backpack.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 843582
+    },
+    {
+      "file": "textures/01_body.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 572035
+    },
+    {
+      "file": "textures/02_faceparts.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 677383
+    },
+    {
+      "file": "textures/03_hair.png",
+      "width": 512,
+      "height": 512,
+      "size_bytes": 105556
+    },
+    {
+      "file": "textures/04_nm_backpack_normals.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 953373
+    },
+    {
+      "file": "textures/05_planekun_face.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 202401
+    },
+    {
+      "file": "textures/06_robo_arm.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 709120
+    },
+    {
+      "file": "textures/07_wear.png",
+      "width": 1024,
+      "height": 1024,
+      "size_bytes": 1013775
+    }
+  ],
+  "vrm_spec": {
+    "file_name": "Seed-san.vrm",
+    "file_size_bytes": 10917800,
+    "file_size_mb": 10.41,
+    "vrm_version": "1.0 (1.0)",
+    "generator": "",
+    "meta": {
+      "name": "Seed-san",
+      "version": "1",
+      "authors": [
+        "VirtualCast, Inc."
+      ],
+      "licenseUrl": "https://vrm.dev/licenses/1.0/",
+      "commercialUsage": "corporation",
+      "allowRedistribution": true,
+      "modification": "allowModificationRedistribution",
+      "avatarPermission": "everyone"
+    },
+    "mesh_count": 5,
+    "primitive_count": 21,
+    "vertex_count": 34059,
+    "triangle_count": 45058,
+    "material_count": 17,
+    "texture_count": 15,
+    "node_count": 147,
+    "estimated_height_m": 1.58,
+    "humanoid_bone_count": 51,
+    "humanoid_bones": {
+      "chest": "chest",
+      "head": "head 1",
+      "hips": "hips",
+      "leftFoot": "foot.L",
+      "leftHand": "hand.L",
+      "leftIndexDistal": "f_index.03.L",
+      "leftIndexIntermediate": "f_index.02.L",
+      "leftIndexProximal": "f_index.01.L",
+      "leftLittleDistal": "f_pinky.03.L",
+      "leftLittleIntermediate": "f_pinky.02.L",
+      "leftLittleProximal": "f_pinky.01.L",
+      "leftLowerArm": "forearm.L",
+      "leftLowerLeg": "shin.L",
+      "leftMiddleDistal": "f_middle.03.L",
+      "leftMiddleIntermediate": "f_middle.02.L",
+      "leftMiddleProximal": "f_middle.01.L",
+      "leftRingDistal": "f_ring.03.L",
+      "leftRingIntermediate": "f_ring.02.L",
+      "leftRingProximal": "f_ring.01.L",
+      "leftShoulder": "shoulder.L",
+      "leftThumbDistal": "thumb.03.L",
+      "leftThumbMetacarpal": "thumb.01.L",
+      "leftThumbProximal": "thumb.02.L",
+      "leftToes": "toe.L",
+      "leftUpperArm": "upper_arm.L",
+      "leftUpperLeg": "thigh.L",
+      "neck": "neck",
+      "rightFoot": "foot.R",
+      "rightHand": "hand.R",
+      "rightIndexDistal": "f_index.03.R",
+      "rightIndexIntermediate": "f_index.02.R",
+      "rightIndexProximal": "f_index.01.R",
+      "rightLittleDistal": "f_pinky.03.R",
+      "rightLittleIntermediate": "f_pinky.02.R",
+      "rightLittleProximal": "f_pinky.01.R",
+      "rightLowerArm": "forearm.R",
+      "rightLowerLeg": "shin.R",
+      "rightMiddleDistal": "f_middle.03.R",
+      "rightMiddleIntermediate": "f_middle.02.R",
+      "rightMiddleProximal": "f_middle.01.R",
+      "rightRingDistal": "f_ring.03.R",
+      "rightRingIntermediate": "f_ring.02.R",
+      "rightRingProximal": "f_ring.01.R",
+      "rightShoulder": "shoulder.R",
+      "rightThumbDistal": "thumb.03.R",
+      "rightThumbMetacarpal": "thumb.01.R",
+      "rightThumbProximal": "thumb.02.R",
+      "rightToes": "toe.R",
+      "rightUpperArm": "upper_arm.R",
+      "rightUpperLeg": "thigh.R",
+      "spine": "spine"
+    },
+    "expression_count": 18,
+    "expressions": [
+      "aa",
+      "angry",
+      "blink",
+      "blinkLeft",
+      "blinkRight",
+      "ee",
+      "happy",
+      "ih",
+      "lookDown",
+      "lookLeft",
+      "lookRight",
+      "lookUp",
+      "neutral",
+      "oh",
+      "ou",
+      "relaxed",
+      "sad",
+      "surprised"
+    ],
+    "morph_target_count": 43,
+    "arkit_likely": false,
+    "spring_bone_chains": 9,
+    "spring_bone_joints": 28,
+    "spring_bone_colliders": 8,
+    "shaders": [
+      "MToon-1.0",
+      "PBR"
+    ]
+  }
+}

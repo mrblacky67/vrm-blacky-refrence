@@ -1,5 +1,8 @@
 database/.raw_booth_cache.jsonl
 database/.raw_item_ids.json
+assets/local/
+assets/previews/
+._tmp_*.glb
 __pycache__/
 *.pyc
 .DS_Store
